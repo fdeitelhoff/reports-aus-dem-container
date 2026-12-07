@@ -1,0 +1,27 @@
+\document
+{
+  \styles
+  {
+    Normal { Font.Name = "DejaVu Sans" Font.Size = 10 }
+    Heading1 : Normal { Font.Size = 23 Font.Bold = true
+      ParagraphFormat.SpaceAfter = "0.25cm" }
+    Heading2 : Normal { Font.Size = 14 Font.Bold = true
+      ParagraphFormat.SpaceBefore = "0.6cm"
+      ParagraphFormat.SpaceAfter = "0.3cm" }
+  }
+  \section
+  [
+    PageSetup
+    {
+      PageFormat = A4
+      TopMargin = "2.4cm" BottomMargin = "2.2cm"
+      LeftMargin = "2cm" RightMargin = "2cm"
+    }
+  ]
+  {
+    \primaryfooter
+    {
+      \paragraph {Synthetische Beispieldaten | Seite \field(Page) / \field(NumPages)}
+    }
+  }
+}

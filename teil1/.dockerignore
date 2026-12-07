@@ -1,0 +1,16 @@
+**
+!Dockerfile
+!Dockerfile.referenz
+!ReportService.csproj
+!packages.lock.json
+!Program.cs
+!Billing.cs
+!ReferencePdf.cs
+!seed.sql
+!Abrechnung.mdddl
+!listlabel/
+listlabel/**
+!listlabel/Abrechnung.json
+!listlabel/ReportPdf.cs
+!listlabel/ReportService.ListLabel.csproj
+!listlabel/packages.lock.json

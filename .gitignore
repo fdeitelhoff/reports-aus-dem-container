@@ -1,0 +1,6 @@
+.serie/
+**/bin/
+**/obj/
+**/__pycache__/
+teil1/november.pdf
+fehler.json

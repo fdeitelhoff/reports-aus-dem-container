@@ -1,0 +1,17 @@
+FROM mcr.microsoft.com/dotnet/sdk:10.0.404-noble@sha256:8c6edfb26c85153f236d26efebd9ad349aec403583f343f201ee67838b23658d AS build
+WORKDIR /src
+COPY ReportService.csproj packages.lock.json ./
+RUN dotnet restore --locked-mode ReportService.csproj
+COPY Program.cs Billing.cs ReferencePdf.cs seed.sql Abrechnung.mdddl ./
+RUN dotnet publish ReportService.csproj -c Release --no-restore -o /publish
+
+FROM mcr.microsoft.com/dotnet/aspnet:10.0.15-noble@sha256:aac50ceef10391e78a899e3d2ccd00bbafa2dcb56ccf4586cbccf00edb84fc21
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends fonts-dejavu-core \
+    && rm -rf /var/lib/apt/lists/*
+WORKDIR /app
+COPY --from=build /publish/ ./
+ENV ASPNETCORE_HTTP_PORTS=8080
+USER $APP_UID
+EXPOSE 8080
+ENTRYPOINT ["dotnet", "ReportService.dll"]
