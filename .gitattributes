@@ -1,0 +1,9 @@
+# Teil 2 und seine Prüfsuite: Bytes unverändert auschecken, auch mit core.autocrlf=true unter Windows.
+# Der Vorlagenkatalog prüft SHA-256-Werte der Projektdateien und Signets, die Skripte brauchen LF.
+/teil2/** -text
+/pruefung/** -text
+/Zusatzproben/** -text
+/pruefen-wsl.sh -text
+/gegenproben.py -text
+/auswertung.py -text
+/absenderproben.py -text

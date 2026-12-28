@@ -1,0 +1,4371 @@
+{
+  "$type": "list",
+  "ProjectMetadata": {
+    "ProjectFormat": 2,
+    "AssemblyVersion": "32.0.0.0",
+    "ConverterVersion": null
+  },
+  "EmbeddedFonts": [],
+  "Filter": "",
+  "IssueRanges": "",
+  "Layers": [
+    {
+      "Condition": "",
+      "Color": "6710886",
+      "FromTemplate": "False",
+      "Name": "Base",
+      "Visible": "1",
+      "LayerId": "0",
+      "TemplateUUID": "",
+      "InternalId": "IoFM52niTUyN1ztNo_G1sQ",
+      "InternalObjectType": "",
+      "ObjectTypeForPropertyGrid": "Layer"
+    },
+    {
+      "Condition": "Page() = 1",
+      "Color": "708549",
+      "FromTemplate": "False",
+      "Name": "First Page",
+      "Visible": "1",
+      "LayerId": "1",
+      "TemplateUUID": "",
+      "InternalId": "aQAspUD75Eu9o58J4s6gmw",
+      "InternalObjectType": "",
+      "ObjectTypeForPropertyGrid": "Layer"
+    },
+    {
+      "Condition": "Page() <> 1",
+      "Color": "15977377",
+      "FromTemplate": "False",
+      "Name": "Following Pages",
+      "Visible": "1",
+      "LayerId": "2",
+      "TemplateUUID": "",
+      "InternalId": "4KKAjkpc2EqI5qkThaYhIQ",
+      "InternalObjectType": "",
+      "ObjectTypeForPropertyGrid": "Layer"
+    }
+  ],
+  "Layout": {
+    "Grid": {
+      "Show": "",
+      "Snap": "",
+      "Spacing": {
+        "Horizontal": "209973",
+        "Vertical": "297011",
+        "InternalId": "65MAkNay80_plJE9D46Fsg",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertySize"
+      },
+      "InternalId": "iXX06MrICkWoquzMaBTUOg",
+      "InternalObjectType": "",
+      "ObjectTypeForPropertyGrid": "PropertyGrid"
+    },
+    "RulerGuides": {
+      "Horizontal": [],
+      "Vertical": [],
+      "InternalId": "-I8OsD2rRUqp6n_i3osVMw",
+      "InternalObjectType": "",
+      "ObjectTypeForPropertyGrid": "PropertyRulerGuides"
+    },
+    "InternalId": "17zBQBoLRUqB3cND-1maXQ",
+    "InternalObjectType": "",
+    "ObjectTypeForPropertyGrid": "PropertyLayoutBase"
+  },
+  "Objects": [
+    {
+      "$type": "drawing",
+      "Frame": {
+        "Layout": "0",
+        "Left": {
+          "Space": "0",
+          "Line": {
+            "Visible": "False",
+            "Color": "LL.Color.Black",
+            "LineType": "0",
+            "Width": "0",
+            "InternalId": "jKGKmgUb8kORaOW08rhndg",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyLine"
+          },
+          "InternalId": "0UgTRclsyU_pYMm7gq6ESA",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+        },
+        "Top": {
+          "Space": "0",
+          "Line": {
+            "Visible": "False",
+            "Color": "LL.Color.Black",
+            "LineType": "0",
+            "Width": "0",
+            "InternalId": "5IFUyV791UOMh7AmqTl5Iw",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyLine"
+          },
+          "InternalId": "pwGDFnZFG0Op-SBqPUUzhg",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+        },
+        "Right": {
+          "Space": "0",
+          "Line": {
+            "Visible": "False",
+            "Color": "LL.Color.Black",
+            "LineType": "0",
+            "Width": "0",
+            "InternalId": "EZLJUy9pp0aGoQNPeBn6dA",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyLine"
+          },
+          "InternalId": "hp4PhYz39ECq0x3QJ4T3Lg",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+        },
+        "Bottom": {
+          "Space": "0",
+          "Line": {
+            "Visible": "False",
+            "Color": "LL.Color.Black",
+            "LineType": "0",
+            "Width": "0",
+            "InternalId": "AnCZ1Hbq6kiOcJ5Vz-dB-g",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyLine"
+          },
+          "InternalId": "kEsldmlZnE2o6nk4dMmt0w",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+        },
+        "InternalId": "QZTexaf4skq7wbx4kafirQ",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyFrame"
+      },
+      "Source": {
+        "EmbeddedContents": "",
+        "Mode": "2",
+        "Formula": "",
+        "Variable": "Signet",
+        "FileInfo": {
+          "FileNameIsRelative": "False",
+          "FileName": "",
+          "InternalId": "hu-HTRYpEEmfh9zB75VOcA",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertyDrawingFileInfo"
+        },
+        "Display": {
+          "OriginalSize": "False",
+          "Alignment": "0",
+          "Isotropic": "True",
+          "InternalId": "llRBkSfte06sOOH77v6cyQ",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertyDisplay"
+        },
+        "SaveAsImage": "0",
+        "Embedded": "False",
+        "InternalId": "w3quVgwMxEKq_pmwlcc61A",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyDrawingContents"
+      },
+      "ExportAsPicture": "False",
+      "LinkUrl": "",
+      "BreakBefore": "False",
+      "AccessibilityAltText": "",
+      "Condition": "True",
+      "IssueCondition": "",
+      "Locked": "False",
+      "Bookmark": {
+        "Level": "0",
+        "Text": "",
+        "InternalId": "X7KbdMyXSU61OCOLgyenUQ",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyBookmark"
+      },
+      "IndexBookmark": {
+        "Level": "0",
+        "Text": "",
+        "InternalId": "KgjGrGLnAUCjLr-n1B5Y-g",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyBookmark"
+      },
+      "ReadOnly": "False",
+      "UUID": "rO4yQSkktE_NZzE0eBXAtA",
+      "LinkUUID": "",
+      "LayerId": 0,
+      "GroupId": 0,
+      "LinkMode": 32,
+      "Name": "",
+      "Selected": "True",
+      "Position": {
+        "Left": "15000",
+        "Top": "12000",
+        "Width": "13000",
+        "Height": "13000",
+        "InternalId": "t-PL52DvJ06bIb681kkZuA",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyRect"
+      },
+      "Animation": {
+        "Animation": "\"\"",
+        "AnimationTime": "1.0",
+        "Color": "LL.Color.White",
+        "PartialAreaOnly": "",
+        "Trigger": {
+          "Trigger": "0",
+          "TriggerDelay": "0.0",
+          "InternalId": "zYlIATvMTkqPTkbImabSeQ",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+        },
+        "InternalId": "JUaE1AGPikydi5qZ9tW_gg",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyAnimation"
+      },
+      "XhtmlAnimation": {
+        "Animation": "\"\"",
+        "AnimationTime": "1.0",
+        "TriggerDelay": "0.0",
+        "InternalId": "PcY1EoKOAEG5i7qox6ZgYg",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+      },
+      "TemplateUUID": "",
+      "InternalId": "cooiQzdM6E6zgtGz5Vsqjw",
+      "InternalObjectType": "Drawing",
+      "ObjectTypeForPropertyGrid": "ObjectDrawing"
+    },
+    {
+      "$type": "text",
+      "AllowPageBreak": "False",
+      "BottomAligned": "0",
+      "Paragraphs": [
+        {
+          "Font": {
+            "Default": "False",
+            "Bold": "True",
+            "Color": "Null()",
+            "FaceName": "\"DejaVu Sans\"",
+            "GdiCharSet": "Null()",
+            "Italic": "Null()",
+            "Size": "14",
+            "Strikeout": "Null()",
+            "Underline": "Null()",
+            "Width": "Null()",
+            "InternalId": "x1cL4JQooUW4W8FXtPGDYw",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyFontExt"
+          },
+          "OutputFormatter": {
+            "FormatterType": "",
+            "SampleText": "Without",
+            "InternalId": "1CuHuYpp30qmud5lkdIVng",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+          },
+          "Adjusted": "",
+          "Alignment": "",
+          "Condition": "",
+          "Contents": "Briefkopf",
+          "ConditionalFormatter": [],
+          "LineSpacing": "",
+          "Wrapping": {
+            "Page": "",
+            "Line": "1",
+            "Force": "False",
+            "InternalId": "3BzlJZ0lrEqki0J2hWucTg",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyParagraphWrapping"
+          },
+          "OptimizeSpaces": "",
+          "ParagraphSpacing": "",
+          "TabAlignment": "",
+          "TabPosition": "",
+          "Unerasable": "",
+          "InternalId": "c2m6zBme-UK0WksscIsdzw",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "Paragraph"
+        },
+        {
+          "Font": {
+            "Default": "False",
+            "Bold": "False",
+            "Color": "Null()",
+            "FaceName": "\"DejaVu Sans\"",
+            "GdiCharSet": "Null()",
+            "Italic": "Null()",
+            "Size": "12",
+            "Strikeout": "Null()",
+            "Underline": "Null()",
+            "Width": "Null()",
+            "InternalId": "DSdaLDaDFkaYXLa8-5YQ9Q",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyFontExt"
+          },
+          "OutputFormatter": {
+            "FormatterType": "",
+            "SampleText": "Without",
+            "InternalId": "03Lemih19Em9fbR_vo0rFw",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+          },
+          "Adjusted": "",
+          "Alignment": "",
+          "Condition": "",
+          "Contents": "\"Nutzungsübersicht  |  \" + Bezug",
+          "ConditionalFormatter": [],
+          "LineSpacing": "",
+          "Wrapping": {
+            "Page": "",
+            "Line": "1",
+            "Force": "False",
+            "InternalId": "7ylJ_7BhfEu1pnOsK4nS6g",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyParagraphWrapping"
+          },
+          "OptimizeSpaces": "",
+          "ParagraphSpacing": "",
+          "TabAlignment": "",
+          "TabPosition": "",
+          "Unerasable": "",
+          "InternalId": "RDNFf5kjCECgxrD0HG1Yrw",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "Paragraph"
+        },
+        {
+          "Font": {
+            "Default": "False",
+            "Bold": "False",
+            "Color": "Null()",
+            "FaceName": "\"DejaVu Sans\"",
+            "GdiCharSet": "Null()",
+            "Italic": "Null()",
+            "Size": "9",
+            "Strikeout": "Null()",
+            "Underline": "Null()",
+            "Width": "Null()",
+            "InternalId": "x0Ch1pvLH0CkbmA7r_8HyA",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyFontExt"
+          },
+          "OutputFormatter": {
+            "FormatterType": "",
+            "SampleText": "Without",
+            "InternalId": "DPtW_svJCkarZFzD0rT-mQ",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+          },
+          "Adjusted": "",
+          "Alignment": "",
+          "Condition": "",
+          "Contents": "Monat + \"  |  Vorlagenstand 1.0\"",
+          "ConditionalFormatter": [],
+          "LineSpacing": "",
+          "Wrapping": {
+            "Page": "",
+            "Line": "1",
+            "Force": "False",
+            "InternalId": "Y8uzdOJDnkyvk632jZ7-QA",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyParagraphWrapping"
+          },
+          "OptimizeSpaces": "",
+          "ParagraphSpacing": "",
+          "TabAlignment": "",
+          "TabPosition": "",
+          "Unerasable": "",
+          "InternalId": "ULg0wgkoMEK51yiJoi1KRA",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "Paragraph"
+        }
+      ],
+      "Direction": "0",
+      "Filling": {
+        "Style": "0",
+        "Color": "LL.Color.LightGray",
+        "InternalId": "9-dvgnoZ5EiEwWg1B70-mg",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyFilling"
+      },
+      "Frame": {
+        "Layout": "0",
+        "Left": {
+          "Space": "0",
+          "Line": {
+            "Visible": "False",
+            "Color": "LL.Color.Black",
+            "LineType": "0",
+            "Width": "0",
+            "InternalId": "sFGSo-Iec0aXANQfOhGJBw",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyLine"
+          },
+          "InternalId": "-eIv6NwPfkyyINsU1Lt2Nw",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+        },
+        "Top": {
+          "Space": "0",
+          "Line": {
+            "Visible": "False",
+            "Color": "LL.Color.Black",
+            "LineType": "0",
+            "Width": "0",
+            "InternalId": "29gphSZhS0OYAB2QCrS_uw",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyLine"
+          },
+          "InternalId": "zWFqiOMg70yQz-w8g8mAzg",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+        },
+        "Right": {
+          "Space": "0",
+          "Line": {
+            "Visible": "False",
+            "Color": "LL.Color.Black",
+            "LineType": "0",
+            "Width": "0",
+            "InternalId": "k6kuSyhFlE23L5iIYubUfg",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyLine"
+          },
+          "InternalId": "s94TtlEuTU2GGxtnXvL0aA",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+        },
+        "Bottom": {
+          "Space": "0",
+          "Line": {
+            "Visible": "False",
+            "Color": "LL.Color.Black",
+            "LineType": "0",
+            "Width": "0",
+            "InternalId": "nZ445mYl8EmnrE8iXez1LQ",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyLine"
+          },
+          "InternalId": "jgVmISdg80iPhwRn7F1cyQ",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+        },
+        "InternalId": "x-FvV3gFMEKFvpKaQT21sg",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyFrame"
+      },
+      "ExportAsPicture": "False",
+      "LinkUrl": "",
+      "BreakBefore": "False",
+      "AccessibilityAltText": "",
+      "Condition": "True",
+      "IssueCondition": "",
+      "Locked": "False",
+      "Bookmark": {
+        "Level": "0",
+        "Text": "",
+        "InternalId": "aKbWKhElZ0ua2AGK8s2YXg",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyBookmark"
+      },
+      "IndexBookmark": {
+        "Level": "0",
+        "Text": "",
+        "InternalId": "9n8ExES-NkafCSm9Fl1hYw",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyBookmark"
+      },
+      "ReadOnly": "False",
+      "UUID": "Zxkk07cXfkqweh_G50HUUQ",
+      "LinkUUID": "",
+      "LayerId": 0,
+      "GroupId": 0,
+      "LinkMode": 32,
+      "Name": "",
+      "Selected": "True",
+      "Position": {
+        "Left": "33000",
+        "Top": "10500",
+        "Width": "164000",
+        "Height": "25000",
+        "InternalId": "scC0hPJtTEe3sPcVa7voXg",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyRect"
+      },
+      "Animation": {
+        "Animation": "\"\"",
+        "AnimationTime": "1.0",
+        "Color": "LL.Color.White",
+        "PartialAreaOnly": "",
+        "Trigger": {
+          "Trigger": "0",
+          "TriggerDelay": "0.0",
+          "InternalId": "0wqu-oRsGky-U44jWhZBbA",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+        },
+        "InternalId": "soZloQogEEagIavfE_qElg",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyAnimation"
+      },
+      "XhtmlAnimation": {
+        "Animation": "\"\"",
+        "AnimationTime": "1.0",
+        "TriggerDelay": "0.0",
+        "InternalId": "j6KO09ri6EmuW880ET0rOw",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+      },
+      "TemplateUUID": "",
+      "InternalId": "hr9A5y9JUUy0XCNT2y-efg",
+      "InternalObjectType": "Text",
+      "ObjectTypeForPropertyGrid": "ObjectText"
+    },
+    {
+      "$type": "reportContainer",
+      "DefaultFont": {
+        "Default": "True",
+        "Bold": "Null()",
+        "Color": "Null()",
+        "FaceName": "Null()",
+        "GdiCharSet": "Null()",
+        "Italic": "Null()",
+        "Size": "Null()",
+        "Strikeout": "Null()",
+        "Underline": "Null()",
+        "Width": "Null()",
+        "InternalId": "bKjz5nt9C0S6SS8a8S8YMw",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyFontExt"
+      },
+      "Filling": {
+        "Pattern": "1",
+        "Color2": "LL.Color.White",
+        "Color3": "LL.Color.White",
+        "Alpha": "50",
+        "Style": "0",
+        "Color": "LL.Color.White",
+        "InternalId": "7d_QiXXXYEWSDbq2ci9Ayw",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyFillingExt"
+      },
+      "Frame": {
+        "Layout": "0",
+        "Left": {
+          "Space": "0",
+          "Line": {
+            "Visible": "False",
+            "Color": "LL.Color.Black",
+            "LineType": "0",
+            "Width": "0",
+            "InternalId": "oAZipbnFv0WNPRlesvZ6KA",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyLine"
+          },
+          "InternalId": "xYYyh_QMakW4r9CH-ua_rQ",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+        },
+        "Top": {
+          "Space": "0",
+          "Line": {
+            "Visible": "False",
+            "Color": "LL.Color.Black",
+            "LineType": "0",
+            "Width": "0",
+            "InternalId": "mnFzg1n9fEG3pt6rNBe48Q",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyLine"
+          },
+          "InternalId": "Re-CLdbIQEu-ujn3WOa_PQ",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+        },
+        "Right": {
+          "Space": "0",
+          "Line": {
+            "Visible": "False",
+            "Color": "LL.Color.Black",
+            "LineType": "0",
+            "Width": "0",
+            "InternalId": "k29MjSMwFUyVc5Vji9NKbw",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyLine"
+          },
+          "InternalId": "0SUpsRywjEWcPbJFaoRn_A",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+        },
+        "Bottom": {
+          "Space": "0",
+          "Line": {
+            "Visible": "False",
+            "Color": "LL.Color.Black",
+            "LineType": "0",
+            "Width": "0",
+            "InternalId": "sj4bHtSF10_K2lM_mEI_Gg",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyLine"
+          },
+          "InternalId": "96QZxpS9aUeq_gDKimRiqQ",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+        },
+        "InternalId": "LMHdi5cVX0Cr4Zgyu0j9Ug",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyFrame"
+      },
+      "SubItems": [
+        {
+          "$type": "table",
+          "Lines": {
+            "Data": [
+              {
+                "$type": "data",
+                "DrillDownLinks": [],
+                "IndexedGroups": "0",
+                "HeightIsDeterministic": true,
+                "Fields": [
+                  {
+                    "$type": "text",
+                    "Filling": {
+                      "Bitmap": {
+                        "EmbeddedContents": "",
+                        "Mode": "0",
+                        "Formula": "",
+                        "Variable": "",
+                        "FileInfo": {
+                          "FileNameIsRelative": "False",
+                          "FileName": "",
+                          "InternalId": "JX8xSYqBNEya2bJFquNBww",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDrawingFileInfo"
+                        },
+                        "Display": {
+                          "OriginalSize": "False",
+                          "Alignment": "0",
+                          "Isotropic": "True",
+                          "InternalId": "fYgD5KGaI0yWBYHnapuSxw",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDisplay"
+                        },
+                        "SaveAsImage": "",
+                        "Embedded": "False",
+                        "InternalId": "xRHin65ijESuXuHsaJG48Q",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyDrawingContents"
+                      },
+                      "Pattern": "1",
+                      "Color2": "LL.Color.White",
+                      "Color3": "LL.Color.White",
+                      "Alpha": "50",
+                      "Style": "0",
+                      "Color": "LL.Scheme.BackgroundColor0",
+                      "InternalId": "jhS6bR33HU_xJ2WGRy3nAw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFillingWithBitmap"
+                    },
+                    "Font": {
+                      "Default": "True",
+                      "Bold": "Null()",
+                      "Color": "Null()",
+                      "FaceName": "Null()",
+                      "GdiCharSet": "Null()",
+                      "Italic": "Null()",
+                      "Size": "Null()",
+                      "Strikeout": "Null()",
+                      "Underline": "Null()",
+                      "Width": "Null()",
+                      "InternalId": "6tQs2Xfml0abtgEClQjgBg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                    },
+                    "Frame": {
+                      "Default": "True",
+                      "Layout": "1",
+                      "Left": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "FZr2HR7sdEyH73MQRLmzfw",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "-lQWXgKFR0aSMpWV-JMz_g",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Top": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "TdTu541sv02h9WoqtQOKFw",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "nZkJikRJyUmxH4wkhkIgwA",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Right": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "uSeGFw8JGEa0C8sZtq_ajQ",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "kXQJBMK5JUCcP4hClPL99Q",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Bottom": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "aOa_gMqWREuVmTBXwDmu5A",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "Y5-NBHO3BUGR0ZqMV1CS1g",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "InternalId": "8NhtGJ4zqE_tb1HiMizNCg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFrameExt"
+                    },
+                    "OutputFormatter": {
+                      "FormatterType": "",
+                      "SampleText": "Without",
+                      "InternalId": "W0vqhT_TVUOSPSZdfmDtzw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+                    },
+                    "Adjusted": "False",
+                    "LineSpacing": "0",
+                    "AlignmentHorizontal": {
+                      "Alignment": "0",
+                      "DecimalPosition": "-10000",
+                      "InternalId": "ZSrSsvaZdEO27zKp6Iwauw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAlignmentHorizontal"
+                    },
+                    "AlignmentVertical": "0",
+                    "Contents": "Ausgabezeile.Id",
+                    "Direction": "0",
+                    "ExportAsPicture": "False",
+                    "FixedHeight": "0",
+                    "Wrapping": {
+                      "FlowControl": "False",
+                      "Line": "1",
+                      "Force": "False",
+                      "InternalId": "-9548pfEM0WRCDRzb6QkZQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFieldWrapping"
+                    },
+                    "OptimizeSpaces": "True",
+                    "ConditionalFormatter": [],
+                    "AccessibilityAltText": "",
+                    "Animation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "Color": "LL.Color.White",
+                      "PartialAreaOnly": "",
+                      "Trigger": {
+                        "Trigger": "0",
+                        "TriggerDelay": "0.0",
+                        "InternalId": "a367fhT5bkWv4F1IbKaAKA",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+                      },
+                      "InternalId": "PbWtbAX5sEGHUMNDc-EPTg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAnimation"
+                    },
+                    "DrillDownLinks": [],
+                    "XhtmlAnimation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "TriggerDelay": "0.0",
+                      "InternalId": "BoYRXZhdDEeSqbYBaGRR9g",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+                    },
+                    "LinkUrl": "",
+                    "SortOrders": null,
+                    "HeightIsDeterministic": true,
+                    "Condition": "True",
+                    "Name": "",
+                    "ObjectType": "",
+                    "Width": "32000",
+                    "InternalId": "_vqJVJgIWECsvyO0kAIAKw",
+                    "InternalObjectType": "Text",
+                    "ObjectTypeForPropertyGrid": "TableFieldText"
+                  },
+                  {
+                    "$type": "text",
+                    "Filling": {
+                      "Bitmap": {
+                        "EmbeddedContents": "",
+                        "Mode": "0",
+                        "Formula": "",
+                        "Variable": "",
+                        "FileInfo": {
+                          "FileNameIsRelative": "False",
+                          "FileName": "",
+                          "InternalId": "cX5vhztpS0K5rf33-U6tcA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDrawingFileInfo"
+                        },
+                        "Display": {
+                          "OriginalSize": "False",
+                          "Alignment": "0",
+                          "Isotropic": "True",
+                          "InternalId": "Izv8rZ-itEuVjIXGVAJWRA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDisplay"
+                        },
+                        "SaveAsImage": "",
+                        "Embedded": "False",
+                        "InternalId": "ZIV358P4CEOCSK7QVdZIqg",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyDrawingContents"
+                      },
+                      "Pattern": "1",
+                      "Color2": "LL.Color.White",
+                      "Color3": "LL.Color.White",
+                      "Alpha": "50",
+                      "Style": "0",
+                      "Color": "LL.Scheme.BackgroundColor0",
+                      "InternalId": "kuhY_ABXdUK4omwQavLFig",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFillingWithBitmap"
+                    },
+                    "Font": {
+                      "Default": "True",
+                      "Bold": "Null()",
+                      "Color": "Null()",
+                      "FaceName": "Null()",
+                      "GdiCharSet": "Null()",
+                      "Italic": "Null()",
+                      "Size": "Null()",
+                      "Strikeout": "Null()",
+                      "Underline": "Null()",
+                      "Width": "Null()",
+                      "InternalId": "ECROkqiWZUeh4Z3fbqRaGQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                    },
+                    "Frame": {
+                      "Default": "True",
+                      "Layout": "1",
+                      "Left": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "UX4MpqzjnEm8Wao9ntY1aw",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "_mI3wkalGUm77Y04s3ZfJw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Top": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "C174wnfktkOjBq0Fv-hL5w",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "-q4xMPfFt0GyC2M8KCjpPw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Right": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "L2Rrf01NEE2V-v61gj51vw",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "IBsrvdnge0uJOV1-5ZkZcg",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Bottom": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "iilEA8dSR0_L-aFHspuFBg",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "FTezmmLY20yea_4M5TvKtg",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "InternalId": "DQarIHGN2kSlNzwLZHQrlw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFrameExt"
+                    },
+                    "OutputFormatter": {
+                      "FormatterType": "",
+                      "SampleText": "Without",
+                      "InternalId": "oMdI_84XF0uoJVCStQfxYA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+                    },
+                    "Adjusted": "False",
+                    "LineSpacing": "0",
+                    "AlignmentHorizontal": {
+                      "Alignment": "0",
+                      "DecimalPosition": "-10000",
+                      "InternalId": "ep9C9neTCECikQg9VzggUg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAlignmentHorizontal"
+                    },
+                    "AlignmentVertical": "0",
+                    "Contents": "Ausgabezeile.Site",
+                    "Direction": "0",
+                    "ExportAsPicture": "False",
+                    "FixedHeight": "0",
+                    "Wrapping": {
+                      "FlowControl": "False",
+                      "Line": "1",
+                      "Force": "False",
+                      "InternalId": "OUwwX1HORU6uSXa0WtvjYw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFieldWrapping"
+                    },
+                    "OptimizeSpaces": "True",
+                    "ConditionalFormatter": [],
+                    "AccessibilityAltText": "",
+                    "Animation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "Color": "LL.Color.White",
+                      "PartialAreaOnly": "",
+                      "Trigger": {
+                        "Trigger": "0",
+                        "TriggerDelay": "0.0",
+                        "InternalId": "C46T2NMUAUuSn3Pta7oxlw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+                      },
+                      "InternalId": "l84R4X9WxkCfHcEo4SZE6A",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAnimation"
+                    },
+                    "DrillDownLinks": [],
+                    "XhtmlAnimation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "TriggerDelay": "0.0",
+                      "InternalId": "6rgFmWNJL0uQv0mHLSLwzw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+                    },
+                    "LinkUrl": "",
+                    "SortOrders": null,
+                    "HeightIsDeterministic": true,
+                    "Condition": "True",
+                    "Name": "",
+                    "ObjectType": "",
+                    "Width": "34000",
+                    "InternalId": "hWrgdjJ950COvDQGoTkpog",
+                    "InternalObjectType": "Text",
+                    "ObjectTypeForPropertyGrid": "TableFieldText"
+                  },
+                  {
+                    "$type": "text",
+                    "Filling": {
+                      "Bitmap": {
+                        "EmbeddedContents": "",
+                        "Mode": "0",
+                        "Formula": "",
+                        "Variable": "",
+                        "FileInfo": {
+                          "FileNameIsRelative": "False",
+                          "FileName": "",
+                          "InternalId": "TYjSJ9D3mkmDxm8qA8VzVQ",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDrawingFileInfo"
+                        },
+                        "Display": {
+                          "OriginalSize": "False",
+                          "Alignment": "0",
+                          "Isotropic": "True",
+                          "InternalId": "_caqW7J4lkqd_wpYlcF8HQ",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDisplay"
+                        },
+                        "SaveAsImage": "",
+                        "Embedded": "False",
+                        "InternalId": "GCxzRpGjKkG8kTj7l0njhQ",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyDrawingContents"
+                      },
+                      "Pattern": "1",
+                      "Color2": "LL.Color.White",
+                      "Color3": "LL.Color.White",
+                      "Alpha": "50",
+                      "Style": "0",
+                      "Color": "LL.Scheme.BackgroundColor0",
+                      "InternalId": "bIkHuYUuEk2JoxAj_YmnkA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFillingWithBitmap"
+                    },
+                    "Font": {
+                      "Default": "True",
+                      "Bold": "Null()",
+                      "Color": "Null()",
+                      "FaceName": "Null()",
+                      "GdiCharSet": "Null()",
+                      "Italic": "Null()",
+                      "Size": "Null()",
+                      "Strikeout": "Null()",
+                      "Underline": "Null()",
+                      "Width": "Null()",
+                      "InternalId": "XkJlMHnk30uY_yDlkWzduQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                    },
+                    "Frame": {
+                      "Default": "True",
+                      "Layout": "1",
+                      "Left": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "kXB2hADl10KD0MCm9MdEvA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "rFVvbHMKDEqOM1TtDRHK5Q",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Top": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "FkUStGSHiE6idDk4E-PHiQ",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "pDjjcsMDjkCw4f5xRDyRVQ",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Right": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "522M-t9MK0G1b10Lx3upyg",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "KRm5nWKxjU2ocKec82h5rA",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Bottom": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "NOmcj7WqNkSGUzFzPAyWmA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "c8K4En_7E0CaxenEpY6tjw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "InternalId": "j1GkTz2eR0SzGWryg-naaA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFrameExt"
+                    },
+                    "OutputFormatter": {
+                      "FormatterType": "",
+                      "SampleText": "Without",
+                      "InternalId": "nyc3GKdpKUSNsxmVB7nk7A",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+                    },
+                    "Adjusted": "False",
+                    "LineSpacing": "0",
+                    "AlignmentHorizontal": {
+                      "Alignment": "0",
+                      "DecimalPosition": "-10000",
+                      "InternalId": "Oel5xXsLhUecJBUwx-XwWg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAlignmentHorizontal"
+                    },
+                    "AlignmentVertical": "0",
+                    "Contents": "Ausgabezeile.Service",
+                    "Direction": "0",
+                    "ExportAsPicture": "False",
+                    "FixedHeight": "0",
+                    "Wrapping": {
+                      "FlowControl": "False",
+                      "Line": "1",
+                      "Force": "False",
+                      "InternalId": "_9IK8bGOUEK10ebhPCeiaw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFieldWrapping"
+                    },
+                    "OptimizeSpaces": "True",
+                    "ConditionalFormatter": [],
+                    "AccessibilityAltText": "",
+                    "Animation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "Color": "LL.Color.White",
+                      "PartialAreaOnly": "",
+                      "Trigger": {
+                        "Trigger": "0",
+                        "TriggerDelay": "0.0",
+                        "InternalId": "fh5ZYCFGPkOrs6fkBsZY4g",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+                      },
+                      "InternalId": "sNbGiYfGhEqcCqVukEJcEg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAnimation"
+                    },
+                    "DrillDownLinks": [],
+                    "XhtmlAnimation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "TriggerDelay": "0.0",
+                      "InternalId": "bidYfQi0REmvEbjzRG4HQQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+                    },
+                    "LinkUrl": "",
+                    "SortOrders": null,
+                    "HeightIsDeterministic": true,
+                    "Condition": "True",
+                    "Name": "",
+                    "ObjectType": "",
+                    "Width": "47000",
+                    "InternalId": "ewf7xbBnkUO4VsZ54_INFw",
+                    "InternalObjectType": "Text",
+                    "ObjectTypeForPropertyGrid": "TableFieldText"
+                  },
+                  {
+                    "$type": "text",
+                    "Filling": {
+                      "Bitmap": {
+                        "EmbeddedContents": "",
+                        "Mode": "0",
+                        "Formula": "",
+                        "Variable": "",
+                        "FileInfo": {
+                          "FileNameIsRelative": "False",
+                          "FileName": "",
+                          "InternalId": "I6lhsEWzQkmcFwh_wCaQ3w",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDrawingFileInfo"
+                        },
+                        "Display": {
+                          "OriginalSize": "False",
+                          "Alignment": "0",
+                          "Isotropic": "True",
+                          "InternalId": "Hyqv3cGT2UWfPl1MXk_YzQ",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDisplay"
+                        },
+                        "SaveAsImage": "",
+                        "Embedded": "False",
+                        "InternalId": "Jlx2MeKy4EqGhh-ixaRmvQ",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyDrawingContents"
+                      },
+                      "Pattern": "1",
+                      "Color2": "LL.Color.White",
+                      "Color3": "LL.Color.White",
+                      "Alpha": "50",
+                      "Style": "0",
+                      "Color": "LL.Scheme.BackgroundColor0",
+                      "InternalId": "k3Nw5CmC60iFaJSIbIHfSg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFillingWithBitmap"
+                    },
+                    "Font": {
+                      "Default": "True",
+                      "Bold": "Null()",
+                      "Color": "Null()",
+                      "FaceName": "Null()",
+                      "GdiCharSet": "Null()",
+                      "Italic": "Null()",
+                      "Size": "Null()",
+                      "Strikeout": "Null()",
+                      "Underline": "Null()",
+                      "Width": "Null()",
+                      "InternalId": "RWsnO60VqkWxMJdYFzGb_Q",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                    },
+                    "Frame": {
+                      "Default": "True",
+                      "Layout": "1",
+                      "Left": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "fc77qozBqUCVBp6tDg2QLQ",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "3kA7ZHrbm0m7YvG4JGWW3A",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Top": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "z7HEcYqp8EGSEg5jFoHeew",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "PFPewtcphU_6C-Z_CLc8Rw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Right": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "thxZcKkLtUmsAhWcckUoxA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "yWqL4Rm1PUK2gqCSFbvO7g",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Bottom": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "F7Fi7xSrE0mxHMQYytGfFg",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "x_gFLZZl3kenNN8CFyfgzw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "InternalId": "JF55RRAI7kekkwjtaRewxg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFrameExt"
+                    },
+                    "OutputFormatter": {
+                      "FormatterType": "",
+                      "SampleText": "Without",
+                      "InternalId": "yYGO1JrJREilAqnGVvrc3g",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+                    },
+                    "Adjusted": "False",
+                    "LineSpacing": "0",
+                    "AlignmentHorizontal": {
+                      "Alignment": "0",
+                      "DecimalPosition": "-10000",
+                      "InternalId": "S6Uhx4qeb0yOArVU5WHpaA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAlignmentHorizontal"
+                    },
+                    "AlignmentVertical": "0",
+                    "Contents": "Ausgabezeile.Status",
+                    "Direction": "0",
+                    "ExportAsPicture": "False",
+                    "FixedHeight": "0",
+                    "Wrapping": {
+                      "FlowControl": "False",
+                      "Line": "1",
+                      "Force": "False",
+                      "InternalId": "UXSujI1kMEK2jSkKXsp9cQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFieldWrapping"
+                    },
+                    "OptimizeSpaces": "True",
+                    "ConditionalFormatter": [],
+                    "AccessibilityAltText": "",
+                    "Animation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "Color": "LL.Color.White",
+                      "PartialAreaOnly": "",
+                      "Trigger": {
+                        "Trigger": "0",
+                        "TriggerDelay": "0.0",
+                        "InternalId": "Ep908-aEL0iOcoQsLC2nIQ",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+                      },
+                      "InternalId": "eqpi1_PCNE6tyK9OmBUpTw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAnimation"
+                    },
+                    "DrillDownLinks": [],
+                    "XhtmlAnimation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "TriggerDelay": "0.0",
+                      "InternalId": "QyIsv_H9JkyuAqnkiYpLsA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+                    },
+                    "LinkUrl": "",
+                    "SortOrders": null,
+                    "HeightIsDeterministic": true,
+                    "Condition": "True",
+                    "Name": "",
+                    "ObjectType": "",
+                    "Width": "40000",
+                    "InternalId": "CqqyGiBWnUO7s5ES7Ij8HQ",
+                    "InternalObjectType": "Text",
+                    "ObjectTypeForPropertyGrid": "TableFieldText"
+                  },
+                  {
+                    "$type": "text",
+                    "Filling": {
+                      "Bitmap": {
+                        "EmbeddedContents": "",
+                        "Mode": "0",
+                        "Formula": "",
+                        "Variable": "",
+                        "FileInfo": {
+                          "FileNameIsRelative": "False",
+                          "FileName": "",
+                          "InternalId": "PCC734YOuk_4_hqco07kGg",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDrawingFileInfo"
+                        },
+                        "Display": {
+                          "OriginalSize": "False",
+                          "Alignment": "0",
+                          "Isotropic": "True",
+                          "InternalId": "Z5GzJegGj0Gc1IhrXCZYwA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDisplay"
+                        },
+                        "SaveAsImage": "",
+                        "Embedded": "False",
+                        "InternalId": "M0NPZm3xUk21YlrLYulKNg",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyDrawingContents"
+                      },
+                      "Pattern": "1",
+                      "Color2": "LL.Color.White",
+                      "Color3": "LL.Color.White",
+                      "Alpha": "50",
+                      "Style": "0",
+                      "Color": "LL.Scheme.BackgroundColor0",
+                      "InternalId": "eMxhgRVW_Ey-cNwhUpBDVQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFillingWithBitmap"
+                    },
+                    "Font": {
+                      "Default": "True",
+                      "Bold": "Null()",
+                      "Color": "Null()",
+                      "FaceName": "Null()",
+                      "GdiCharSet": "Null()",
+                      "Italic": "Null()",
+                      "Size": "Null()",
+                      "Strikeout": "Null()",
+                      "Underline": "Null()",
+                      "Width": "Null()",
+                      "InternalId": "ChfqQIDnfkOYArNLODnMsQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                    },
+                    "Frame": {
+                      "Default": "True",
+                      "Layout": "1",
+                      "Left": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "iuNgsRo1ikeohkbMcjmHaw",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "_WJg59eaUkqSCK9iTH9WVg",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Top": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "zpf9UsJNZkaaLEvwY__1eA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "_k6NOwvLbEibfLk_fv9kCw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Right": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "2gacQ6nYo0eoyDIGMuHzOA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "Tuvat9a0wk25atImARmNpA",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Bottom": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "sSLT1ggU7kyOkAN6LVeQtw",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "1xYId44QyUOzCjuRffE_KA",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "InternalId": "ty-qZ6i6306cW99ORzKyMg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFrameExt"
+                    },
+                    "OutputFormatter": {
+                      "FormatterType": "",
+                      "SampleText": "Without",
+                      "InternalId": "GbNKym5mzk2AIOcMMS6ZGQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+                    },
+                    "Adjusted": "False",
+                    "LineSpacing": "0",
+                    "AlignmentHorizontal": {
+                      "Alignment": "0",
+                      "DecimalPosition": "-10000",
+                      "InternalId": "3Fi1qWcFcEGQwX-j7rLkhQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAlignmentHorizontal"
+                    },
+                    "AlignmentVertical": "0",
+                    "Contents": "Ausgabezeile.Units",
+                    "Direction": "0",
+                    "ExportAsPicture": "False",
+                    "FixedHeight": "0",
+                    "Wrapping": {
+                      "FlowControl": "False",
+                      "Line": "1",
+                      "Force": "False",
+                      "InternalId": "PEKbpbwEO0el0ssqzzZWXQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFieldWrapping"
+                    },
+                    "OptimizeSpaces": "True",
+                    "ConditionalFormatter": [],
+                    "AccessibilityAltText": "",
+                    "Animation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "Color": "LL.Color.White",
+                      "PartialAreaOnly": "",
+                      "Trigger": {
+                        "Trigger": "0",
+                        "TriggerDelay": "0.0",
+                        "InternalId": "NwfZJSWIikCDTCcgHp4FCQ",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+                      },
+                      "InternalId": "RGwIpRr-O0WblSOO_YSMyw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAnimation"
+                    },
+                    "DrillDownLinks": [],
+                    "XhtmlAnimation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "TriggerDelay": "0.0",
+                      "InternalId": "mMyLa-kByUudqKogblPlwQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+                    },
+                    "LinkUrl": "",
+                    "SortOrders": null,
+                    "HeightIsDeterministic": true,
+                    "Condition": "True",
+                    "Name": "",
+                    "ObjectType": "",
+                    "Width": "27000",
+                    "InternalId": "7ijPupjsqUmuz2mJOuSkRg",
+                    "InternalObjectType": "Text",
+                    "ObjectTypeForPropertyGrid": "TableFieldText"
+                  }
+                ],
+                "IndexBookmark": {
+                  "Level": "0",
+                  "Text": "",
+                  "InternalId": "D39UxrNV302Xnjr8XjdsVQ",
+                  "InternalObjectType": "",
+                  "ObjectTypeForPropertyGrid": "PropertyBookmark"
+                },
+                "Anchor": {
+                  "Contents": "0",
+                  "ToTop": "True",
+                  "InternalId": "2fiOqUaR8kuMduf8z3YvxA",
+                  "InternalObjectType": "",
+                  "ObjectTypeForPropertyGrid": "PropertyAnchor"
+                },
+                "Name": "",
+                "Condition": "True",
+                "DisplayInDesigner": "True",
+                "ReservedSpace": {
+                  "Left": "0",
+                  "Top": "0",
+                  "Right": "0",
+                  "Bottom": "0",
+                  "InternalId": "tgYeu1AX5Eyan2BCL_YJzQ",
+                  "InternalObjectType": "",
+                  "ObjectTypeForPropertyGrid": "PropertyReservedSpace"
+                },
+                "DefaultFont": {
+                  "Default": "True",
+                  "Bold": "Null()",
+                  "Color": "Null()",
+                  "FaceName": "Null()",
+                  "GdiCharSet": "Null()",
+                  "Italic": "Null()",
+                  "Size": "Null()",
+                  "Strikeout": "Null()",
+                  "Underline": "Null()",
+                  "Width": "Null()",
+                  "InternalId": "kN_WE1vaO0KSbs5Cz1aEfQ",
+                  "InternalObjectType": "",
+                  "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                },
+                "Bookmark": {
+                  "Level": "0",
+                  "Text": "",
+                  "InternalId": "SXIUeQdyJUG28I5oW0ZMfw",
+                  "InternalObjectType": "",
+                  "ObjectTypeForPropertyGrid": "PropertyBookmark"
+                },
+                "InternalId": "EbHJkO81CEaCq7uZxys4Fw",
+                "InternalObjectType": "Line",
+                "ObjectTypeForPropertyGrid": "TableLineData"
+              }
+            ],
+            "Header": [
+              {
+                "$type": "header",
+                "HeightIsDeterministic": true,
+                "Fields": [
+                  {
+                    "$type": "text",
+                    "Filling": {
+                      "Bitmap": {
+                        "EmbeddedContents": "",
+                        "Mode": "0",
+                        "Formula": "",
+                        "Variable": "",
+                        "FileInfo": {
+                          "FileNameIsRelative": "False",
+                          "FileName": "",
+                          "InternalId": "9C1xoQGPuUCmr65j38saxw",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDrawingFileInfo"
+                        },
+                        "Display": {
+                          "OriginalSize": "False",
+                          "Alignment": "0",
+                          "Isotropic": "True",
+                          "InternalId": "WKLcX4g79kiBnAnrxZlViw",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDisplay"
+                        },
+                        "SaveAsImage": "",
+                        "Embedded": "False",
+                        "InternalId": "1V9lkTTaaE_PJ7EWNdD0MQ",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyDrawingContents"
+                      },
+                      "Pattern": "1",
+                      "Color2": "LL.Color.White",
+                      "Color3": "LL.Color.White",
+                      "Alpha": "50",
+                      "Style": "0",
+                      "Color": "LL.Scheme.BackgroundColor0",
+                      "InternalId": "wKbgiEBizE6LiaGd2HZ4gw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFillingWithBitmap"
+                    },
+                    "Font": {
+                      "Default": "True",
+                      "Bold": "Null()",
+                      "Color": "Null()",
+                      "FaceName": "Null()",
+                      "GdiCharSet": "Null()",
+                      "Italic": "Null()",
+                      "Size": "Null()",
+                      "Strikeout": "Null()",
+                      "Underline": "Null()",
+                      "Width": "Null()",
+                      "InternalId": "_X78hQGcaUafSJK_rkOh0w",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                    },
+                    "Frame": {
+                      "Default": "True",
+                      "Layout": "1",
+                      "Left": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "h8-3F9FZcEOdHCtkwSUBiQ",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "8e__d0P8eUq0Fe2s_nrS2g",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Top": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "wBCLo-02WkGvfA0iHIWVng",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "-Utm-YgJmkOuFkAc1NfgfQ",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Right": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "2_mOdi2RjESJYlJ4J5DQ5Q",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "Obwwnh17ZUSgaHzVLR3GNg",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Bottom": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "QodFBpavekW_eL-pS-0bEw",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "zCkEAin9_kijxByB7RvXoQ",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "InternalId": "IErWba6aOUKqDb0ThGpHSw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFrameExt"
+                    },
+                    "OutputFormatter": {
+                      "FormatterType": "",
+                      "SampleText": "Without",
+                      "InternalId": "QTIuF5NX-ECWyUZDl-pO6w",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+                    },
+                    "Adjusted": "False",
+                    "LineSpacing": "0",
+                    "AlignmentHorizontal": {
+                      "Alignment": "0",
+                      "DecimalPosition": "-10000",
+                      "InternalId": "Uoc-9_kdG0iUYPbVIJ692g",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAlignmentHorizontal"
+                    },
+                    "AlignmentVertical": "0",
+                    "Contents": "\"Buchung\"",
+                    "Direction": "0",
+                    "ExportAsPicture": "False",
+                    "FixedHeight": "0",
+                    "Wrapping": {
+                      "FlowControl": "False",
+                      "Line": "1",
+                      "Force": "False",
+                      "InternalId": "Mz15xpQzgkecxPAORRhCbw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFieldWrapping"
+                    },
+                    "OptimizeSpaces": "True",
+                    "ConditionalFormatter": [],
+                    "AccessibilityAltText": "",
+                    "Animation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "Color": "LL.Color.White",
+                      "PartialAreaOnly": "",
+                      "Trigger": {
+                        "Trigger": "0",
+                        "TriggerDelay": "0.0",
+                        "InternalId": "gE5Oio4oSU_-6hiQ0RTb0g",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+                      },
+                      "InternalId": "DQahDzBXuEyWo2bGGpZNBA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAnimation"
+                    },
+                    "DrillDownLinks": [],
+                    "XhtmlAnimation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "TriggerDelay": "0.0",
+                      "InternalId": "PdWJcdlfx0y9ozIM1CPPgg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+                    },
+                    "LinkUrl": "",
+                    "SortOrders": null,
+                    "HeightIsDeterministic": true,
+                    "Condition": "True",
+                    "Name": "",
+                    "ObjectType": "",
+                    "Width": "32000",
+                    "InternalId": "Y5SGYwRowUmZ6wl8uvHaUQ",
+                    "InternalObjectType": "Text",
+                    "ObjectTypeForPropertyGrid": "TableFieldText"
+                  },
+                  {
+                    "$type": "text",
+                    "Filling": {
+                      "Bitmap": {
+                        "EmbeddedContents": "",
+                        "Mode": "0",
+                        "Formula": "",
+                        "Variable": "",
+                        "FileInfo": {
+                          "FileNameIsRelative": "False",
+                          "FileName": "",
+                          "InternalId": "3RwcgwWHUEmxEP9xBRkotA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDrawingFileInfo"
+                        },
+                        "Display": {
+                          "OriginalSize": "False",
+                          "Alignment": "0",
+                          "Isotropic": "True",
+                          "InternalId": "LY6O2R5la02EX8Rj2BhWhw",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDisplay"
+                        },
+                        "SaveAsImage": "",
+                        "Embedded": "False",
+                        "InternalId": "PbBirNorxE2qFp7KOhUtZQ",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyDrawingContents"
+                      },
+                      "Pattern": "1",
+                      "Color2": "LL.Color.White",
+                      "Color3": "LL.Color.White",
+                      "Alpha": "50",
+                      "Style": "0",
+                      "Color": "LL.Scheme.BackgroundColor0",
+                      "InternalId": "MGisahQGzUm0xNuFFQeq3w",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFillingWithBitmap"
+                    },
+                    "Font": {
+                      "Default": "True",
+                      "Bold": "Null()",
+                      "Color": "Null()",
+                      "FaceName": "Null()",
+                      "GdiCharSet": "Null()",
+                      "Italic": "Null()",
+                      "Size": "Null()",
+                      "Strikeout": "Null()",
+                      "Underline": "Null()",
+                      "Width": "Null()",
+                      "InternalId": "NT0kpqR4zkiV52dXaRNfeg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                    },
+                    "Frame": {
+                      "Default": "True",
+                      "Layout": "1",
+                      "Left": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "CuwC5PpctkSKiCcF5p-ksA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "02NgHM7xa0WUumV1hwpX_w",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Top": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "LZAMOWbhJkeWshOMvTesBg",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "fNLssPSpZ0S2_gqUR5cMCQ",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Right": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "_nYsereVg0yT_fxKGUPU2A",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "ZHOswt1jyUucr5WOeJ5Avw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Bottom": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "421vgbO5REuhnnOMiqfrWg",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "w__gxfeLjUmWeGr7JDaEvw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "InternalId": "sCNF2D_xLUOgF6yd6gt3sg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFrameExt"
+                    },
+                    "OutputFormatter": {
+                      "FormatterType": "",
+                      "SampleText": "Without",
+                      "InternalId": "pTNCwrt_00KCrnFxzA5faw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+                    },
+                    "Adjusted": "False",
+                    "LineSpacing": "0",
+                    "AlignmentHorizontal": {
+                      "Alignment": "0",
+                      "DecimalPosition": "-10000",
+                      "InternalId": "3H6ZF8wosUSFaG7FJMyRkg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAlignmentHorizontal"
+                    },
+                    "AlignmentVertical": "0",
+                    "Contents": "\"Standort\"",
+                    "Direction": "0",
+                    "ExportAsPicture": "False",
+                    "FixedHeight": "0",
+                    "Wrapping": {
+                      "FlowControl": "False",
+                      "Line": "1",
+                      "Force": "False",
+                      "InternalId": "-Jlpe7pxHUm0a9mxfnvFiA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFieldWrapping"
+                    },
+                    "OptimizeSpaces": "True",
+                    "ConditionalFormatter": [],
+                    "AccessibilityAltText": "",
+                    "Animation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "Color": "LL.Color.White",
+                      "PartialAreaOnly": "",
+                      "Trigger": {
+                        "Trigger": "0",
+                        "TriggerDelay": "0.0",
+                        "InternalId": "nlsHKvilA0KcrJ07pA_YRw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+                      },
+                      "InternalId": "NLSi3DoEQU66ExmYinjBSQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAnimation"
+                    },
+                    "DrillDownLinks": [],
+                    "XhtmlAnimation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "TriggerDelay": "0.0",
+                      "InternalId": "0bN-Ly3tq0eJy_Z8iG3kCQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+                    },
+                    "LinkUrl": "",
+                    "SortOrders": null,
+                    "HeightIsDeterministic": true,
+                    "Condition": "True",
+                    "Name": "",
+                    "ObjectType": "",
+                    "Width": "34000",
+                    "InternalId": "3GENF_iCukqTZ0wezT0niA",
+                    "InternalObjectType": "Text",
+                    "ObjectTypeForPropertyGrid": "TableFieldText"
+                  },
+                  {
+                    "$type": "text",
+                    "Filling": {
+                      "Bitmap": {
+                        "EmbeddedContents": "",
+                        "Mode": "0",
+                        "Formula": "",
+                        "Variable": "",
+                        "FileInfo": {
+                          "FileNameIsRelative": "False",
+                          "FileName": "",
+                          "InternalId": "Eisuxq8XhUeq6Y8XssriXw",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDrawingFileInfo"
+                        },
+                        "Display": {
+                          "OriginalSize": "False",
+                          "Alignment": "0",
+                          "Isotropic": "True",
+                          "InternalId": "-pSpz0YHtEqnr2bzTeJXHg",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDisplay"
+                        },
+                        "SaveAsImage": "",
+                        "Embedded": "False",
+                        "InternalId": "TrUVyvS9Hk2YnHYTK0yJ7g",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyDrawingContents"
+                      },
+                      "Pattern": "1",
+                      "Color2": "LL.Color.White",
+                      "Color3": "LL.Color.White",
+                      "Alpha": "50",
+                      "Style": "0",
+                      "Color": "LL.Scheme.BackgroundColor0",
+                      "InternalId": "4BJgy-sEB0i6pBpDyYoqow",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFillingWithBitmap"
+                    },
+                    "Font": {
+                      "Default": "True",
+                      "Bold": "Null()",
+                      "Color": "Null()",
+                      "FaceName": "Null()",
+                      "GdiCharSet": "Null()",
+                      "Italic": "Null()",
+                      "Size": "Null()",
+                      "Strikeout": "Null()",
+                      "Underline": "Null()",
+                      "Width": "Null()",
+                      "InternalId": "mGfMzgmEJ0ujxSUomafVDQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                    },
+                    "Frame": {
+                      "Default": "True",
+                      "Layout": "1",
+                      "Left": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "mfz-XvmL9UO-R4t56DAl1A",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "PCFIRG2HhEKSlGboEVNfCw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Top": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "IA4aOiSrKkCcufHN0UoK5A",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "1ehLM93CuUGYGUDS2SH-eA",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Right": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "kTUBZFa_7kG1on35jcPwxg",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "K4JnlKHHHUmmejEsuTxqWA",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Bottom": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "QFIwR7USyU2Qg8KvUNPyEw",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "BVUlmk83SE_olTuWIuxqbg",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "InternalId": "exORx0ncFU6IHDT8iJWXOQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFrameExt"
+                    },
+                    "OutputFormatter": {
+                      "FormatterType": "",
+                      "SampleText": "Without",
+                      "InternalId": "2Zl9NgUTbUeSUcG1xQl2dA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+                    },
+                    "Adjusted": "False",
+                    "LineSpacing": "0",
+                    "AlignmentHorizontal": {
+                      "Alignment": "0",
+                      "DecimalPosition": "-10000",
+                      "InternalId": "7KfmHMHvyU2SL_HCqhLK1A",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAlignmentHorizontal"
+                    },
+                    "AlignmentVertical": "0",
+                    "Contents": "\"Leistung\"",
+                    "Direction": "0",
+                    "ExportAsPicture": "False",
+                    "FixedHeight": "0",
+                    "Wrapping": {
+                      "FlowControl": "False",
+                      "Line": "1",
+                      "Force": "False",
+                      "InternalId": "qcRxeZd06Eya3DQlF0cqyw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFieldWrapping"
+                    },
+                    "OptimizeSpaces": "True",
+                    "ConditionalFormatter": [],
+                    "AccessibilityAltText": "",
+                    "Animation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "Color": "LL.Color.White",
+                      "PartialAreaOnly": "",
+                      "Trigger": {
+                        "Trigger": "0",
+                        "TriggerDelay": "0.0",
+                        "InternalId": "leMX9ztyW0GQ0PIz8Az0Xw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+                      },
+                      "InternalId": "KyPzlH75H0q0ornD8EznEQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAnimation"
+                    },
+                    "DrillDownLinks": [],
+                    "XhtmlAnimation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "TriggerDelay": "0.0",
+                      "InternalId": "eS6e9u9SzkuWqdVS4rC1ug",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+                    },
+                    "LinkUrl": "",
+                    "SortOrders": null,
+                    "HeightIsDeterministic": true,
+                    "Condition": "True",
+                    "Name": "",
+                    "ObjectType": "",
+                    "Width": "47000",
+                    "InternalId": "JOj_AQQSOU_e2flYcvIfCg",
+                    "InternalObjectType": "Text",
+                    "ObjectTypeForPropertyGrid": "TableFieldText"
+                  },
+                  {
+                    "$type": "text",
+                    "Filling": {
+                      "Bitmap": {
+                        "EmbeddedContents": "",
+                        "Mode": "0",
+                        "Formula": "",
+                        "Variable": "",
+                        "FileInfo": {
+                          "FileNameIsRelative": "False",
+                          "FileName": "",
+                          "InternalId": "Cl4SF-gG-kCWhxxNVHm7PA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDrawingFileInfo"
+                        },
+                        "Display": {
+                          "OriginalSize": "False",
+                          "Alignment": "0",
+                          "Isotropic": "True",
+                          "InternalId": "PRW-o_CK9kS9C6dGSxCGMQ",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDisplay"
+                        },
+                        "SaveAsImage": "",
+                        "Embedded": "False",
+                        "InternalId": "11gJ4g2Sbkq-O-ThLMJCFg",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyDrawingContents"
+                      },
+                      "Pattern": "1",
+                      "Color2": "LL.Color.White",
+                      "Color3": "LL.Color.White",
+                      "Alpha": "50",
+                      "Style": "0",
+                      "Color": "LL.Scheme.BackgroundColor0",
+                      "InternalId": "7WQX8KPYjEuQZssBXC45WQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFillingWithBitmap"
+                    },
+                    "Font": {
+                      "Default": "True",
+                      "Bold": "Null()",
+                      "Color": "Null()",
+                      "FaceName": "Null()",
+                      "GdiCharSet": "Null()",
+                      "Italic": "Null()",
+                      "Size": "Null()",
+                      "Strikeout": "Null()",
+                      "Underline": "Null()",
+                      "Width": "Null()",
+                      "InternalId": "I1-PxzfmCUOqcxA2z9I2ng",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                    },
+                    "Frame": {
+                      "Default": "True",
+                      "Layout": "1",
+                      "Left": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "MYwwxFvPTEKh4Ks2fGfaYg",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "uItrK78kD0uF8J-yvCPbDA",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Top": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "IqkH8tk4VEixu8R8xN_sug",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "oaenFpg3mEShxspjbkEt2A",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Right": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "MfqCW0987EuAWDDt3bD_5Q",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "-NVPWFuBeEuCFdT7bpaPPA",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Bottom": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "LWjniJmTwkOtkNVihHOz9g",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "6CxP81fXN0idA-nRDlzo1A",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "InternalId": "dqbJFvk_zkitQQy3mFG0Yw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFrameExt"
+                    },
+                    "OutputFormatter": {
+                      "FormatterType": "",
+                      "SampleText": "Without",
+                      "InternalId": "-Z1pTu73lEehgYB-lAraSg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+                    },
+                    "Adjusted": "False",
+                    "LineSpacing": "0",
+                    "AlignmentHorizontal": {
+                      "Alignment": "0",
+                      "DecimalPosition": "-10000",
+                      "InternalId": "QhwayVxBsUe3Un67cBKQmw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAlignmentHorizontal"
+                    },
+                    "AlignmentVertical": "0",
+                    "Contents": "\"Status\"",
+                    "Direction": "0",
+                    "ExportAsPicture": "False",
+                    "FixedHeight": "0",
+                    "Wrapping": {
+                      "FlowControl": "False",
+                      "Line": "1",
+                      "Force": "False",
+                      "InternalId": "hWvqSf3pR0aaGmrtBuu-Ng",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFieldWrapping"
+                    },
+                    "OptimizeSpaces": "True",
+                    "ConditionalFormatter": [],
+                    "AccessibilityAltText": "",
+                    "Animation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "Color": "LL.Color.White",
+                      "PartialAreaOnly": "",
+                      "Trigger": {
+                        "Trigger": "0",
+                        "TriggerDelay": "0.0",
+                        "InternalId": "rGgF6fzEr0mpBmOTf8pIOA",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+                      },
+                      "InternalId": "7FVH2YzvTk_r14YFOjLhbQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAnimation"
+                    },
+                    "DrillDownLinks": [],
+                    "XhtmlAnimation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "TriggerDelay": "0.0",
+                      "InternalId": "a_5G2gdy2UGVO95TC7L-pA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+                    },
+                    "LinkUrl": "",
+                    "SortOrders": null,
+                    "HeightIsDeterministic": true,
+                    "Condition": "True",
+                    "Name": "",
+                    "ObjectType": "",
+                    "Width": "40000",
+                    "InternalId": "imSnMr87K0C4feF_-_AGDQ",
+                    "InternalObjectType": "Text",
+                    "ObjectTypeForPropertyGrid": "TableFieldText"
+                  },
+                  {
+                    "$type": "text",
+                    "Filling": {
+                      "Bitmap": {
+                        "EmbeddedContents": "",
+                        "Mode": "0",
+                        "Formula": "",
+                        "Variable": "",
+                        "FileInfo": {
+                          "FileNameIsRelative": "False",
+                          "FileName": "",
+                          "InternalId": "aNBbn23di0uEfvZhxho8Fg",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDrawingFileInfo"
+                        },
+                        "Display": {
+                          "OriginalSize": "False",
+                          "Alignment": "0",
+                          "Isotropic": "True",
+                          "InternalId": "Qend_zvG8kiMrnmIcYqq6g",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDisplay"
+                        },
+                        "SaveAsImage": "",
+                        "Embedded": "False",
+                        "InternalId": "88xdSBWfn06LfhbLu4v9ng",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyDrawingContents"
+                      },
+                      "Pattern": "1",
+                      "Color2": "LL.Color.White",
+                      "Color3": "LL.Color.White",
+                      "Alpha": "50",
+                      "Style": "0",
+                      "Color": "LL.Scheme.BackgroundColor0",
+                      "InternalId": "spXicL5xfE_ch5HlO44DQQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFillingWithBitmap"
+                    },
+                    "Font": {
+                      "Default": "True",
+                      "Bold": "Null()",
+                      "Color": "Null()",
+                      "FaceName": "Null()",
+                      "GdiCharSet": "Null()",
+                      "Italic": "Null()",
+                      "Size": "Null()",
+                      "Strikeout": "Null()",
+                      "Underline": "Null()",
+                      "Width": "Null()",
+                      "InternalId": "FmMwGDqoKUazuAtlHqe5EQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                    },
+                    "Frame": {
+                      "Default": "True",
+                      "Layout": "1",
+                      "Left": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "pYbjPyQ2oUK9nw-vWosyGg",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "7v5rU5mzXkWm4wZUFGOoHg",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Top": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "gz-BjJWEmUq7uCVuHiAIUA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "qBkYqOjE-0mHCHo-WYxnPA",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Right": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "7vY66xDDT0i8RSIr5DxhYw",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "QIjDiH7VpEmogpDzHyjP8Q",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Bottom": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "7NaqUj2KbECu_V7-xH1x5Q",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "hiH_hGg4R0C8jimj2wU6Vw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "InternalId": "O3CNv1_Nok2ss97dBjVq2w",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFrameExt"
+                    },
+                    "OutputFormatter": {
+                      "FormatterType": "",
+                      "SampleText": "Without",
+                      "InternalId": "h9GSnBwAhE2EGpQxc6JPzQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+                    },
+                    "Adjusted": "False",
+                    "LineSpacing": "0",
+                    "AlignmentHorizontal": {
+                      "Alignment": "0",
+                      "DecimalPosition": "-10000",
+                      "InternalId": "sg_Y0Jy6U06xf_L_X8sfgA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAlignmentHorizontal"
+                    },
+                    "AlignmentVertical": "0",
+                    "Contents": "\"Menge\"",
+                    "Direction": "0",
+                    "ExportAsPicture": "False",
+                    "FixedHeight": "0",
+                    "Wrapping": {
+                      "FlowControl": "False",
+                      "Line": "1",
+                      "Force": "False",
+                      "InternalId": "DALlS1_IMEKimN1MfFAwvg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFieldWrapping"
+                    },
+                    "OptimizeSpaces": "True",
+                    "ConditionalFormatter": [],
+                    "AccessibilityAltText": "",
+                    "Animation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "Color": "LL.Color.White",
+                      "PartialAreaOnly": "",
+                      "Trigger": {
+                        "Trigger": "0",
+                        "TriggerDelay": "0.0",
+                        "InternalId": "SpLGLbQulU2b_PEFf3yYPw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+                      },
+                      "InternalId": "cUV1J9KBDE2uCjodZugtsA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAnimation"
+                    },
+                    "DrillDownLinks": [],
+                    "XhtmlAnimation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "TriggerDelay": "0.0",
+                      "InternalId": "YGgQPDBMBk_rvmiev05Cxg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+                    },
+                    "LinkUrl": "",
+                    "SortOrders": null,
+                    "HeightIsDeterministic": true,
+                    "Condition": "True",
+                    "Name": "",
+                    "ObjectType": "",
+                    "Width": "27000",
+                    "InternalId": "b4eIQia2H0WNT31NWKkS7w",
+                    "InternalObjectType": "Text",
+                    "ObjectTypeForPropertyGrid": "TableFieldText"
+                  }
+                ],
+                "IndexBookmark": {
+                  "Level": "0",
+                  "Text": "",
+                  "InternalId": "dsMcBMFo80OlqZufI9OqlA",
+                  "InternalObjectType": "",
+                  "ObjectTypeForPropertyGrid": "PropertyBookmark"
+                },
+                "Anchor": {
+                  "Contents": "0",
+                  "ToTop": "True",
+                  "InternalId": "P4Fs_19tV0Wd88H3jwcRsg",
+                  "InternalObjectType": "",
+                  "ObjectTypeForPropertyGrid": "PropertyAnchor"
+                },
+                "Name": "",
+                "Condition": "True",
+                "DisplayInDesigner": "True",
+                "ReservedSpace": {
+                  "Left": "0",
+                  "Top": "0",
+                  "Right": "0",
+                  "Bottom": "0",
+                  "InternalId": "_zaxO_p0ykSDfh2Xp54D0Q",
+                  "InternalObjectType": "",
+                  "ObjectTypeForPropertyGrid": "PropertyReservedSpace"
+                },
+                "DefaultFont": {
+                  "Default": "True",
+                  "Bold": "Null()",
+                  "Color": "Null()",
+                  "FaceName": "Null()",
+                  "GdiCharSet": "Null()",
+                  "Italic": "Null()",
+                  "Size": "Null()",
+                  "Strikeout": "Null()",
+                  "Underline": "Null()",
+                  "Width": "Null()",
+                  "InternalId": "_Vo5i4tQckq7Vnho9xAfBQ",
+                  "InternalObjectType": "",
+                  "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                },
+                "Bookmark": {
+                  "Level": "0",
+                  "Text": "",
+                  "InternalId": "7WeRgvhRPU_zELgBX2yLIA",
+                  "InternalObjectType": "",
+                  "ObjectTypeForPropertyGrid": "PropertyBookmark"
+                },
+                "InternalId": "OI9tFKDJy0GI5KO4MRBPAQ",
+                "InternalObjectType": "Line",
+                "ObjectTypeForPropertyGrid": "TableLineHeader"
+              }
+            ],
+            "GroupHeader": [],
+            "GroupFooter": [],
+            "Footer": [
+              {
+                "$type": "footer",
+                "IndexedGroups": "0",
+                "HeightIsDeterministic": true,
+                "Fields": [
+                  {
+                    "$type": "text",
+                    "Filling": {
+                      "Bitmap": {
+                        "EmbeddedContents": "",
+                        "Mode": "0",
+                        "Formula": "",
+                        "Variable": "",
+                        "FileInfo": {
+                          "FileNameIsRelative": "False",
+                          "FileName": "",
+                          "InternalId": "2sxhyf1APEK570ZoQBAyjg",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDrawingFileInfo"
+                        },
+                        "Display": {
+                          "OriginalSize": "False",
+                          "Alignment": "0",
+                          "Isotropic": "True",
+                          "InternalId": "DTtWR7fSrEWRah2WBtyA9Q",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDisplay"
+                        },
+                        "SaveAsImage": "",
+                        "Embedded": "False",
+                        "InternalId": "jXgpBOTNgk2bsgA0sVeWEA",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyDrawingContents"
+                      },
+                      "Pattern": "1",
+                      "Color2": "LL.Color.White",
+                      "Color3": "LL.Color.White",
+                      "Alpha": "50",
+                      "Style": "0",
+                      "Color": "LL.Scheme.BackgroundColor0",
+                      "InternalId": "7dTorDn4fk2CQtOxvKbMaQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFillingWithBitmap"
+                    },
+                    "Font": {
+                      "Default": "True",
+                      "Bold": "Null()",
+                      "Color": "Null()",
+                      "FaceName": "Null()",
+                      "GdiCharSet": "Null()",
+                      "Italic": "Null()",
+                      "Size": "Null()",
+                      "Strikeout": "Null()",
+                      "Underline": "Null()",
+                      "Width": "Null()",
+                      "InternalId": "LCUYq9vm60GaXXCorhAGsA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                    },
+                    "Frame": {
+                      "Default": "True",
+                      "Layout": "1",
+                      "Left": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "bEipVcW6ZkqlYunF-rF70Q",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "tNVInlCsvEqLxCTRgfs7Bg",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Top": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "iKcOHzGhoUC1NJUnX384-g",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "BEl_dhgOSUywYW3QN8I0nw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Right": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "59tTryrskkqnWKMCy6GxbA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "7n9zeSL0GkOclUFPk2iGVw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Bottom": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "HNernYJJ-0CkkDrkczueSQ",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "kN_5Kk8apkCNBH0q_F3uWA",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "InternalId": "xBVSts-RTE6MEAQB-C3WWA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFrameExt"
+                    },
+                    "OutputFormatter": {
+                      "FormatterType": "",
+                      "SampleText": "Without",
+                      "InternalId": "llK2VP1-WUyK9RqCgrPiMQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+                    },
+                    "Adjusted": "False",
+                    "LineSpacing": "0",
+                    "AlignmentHorizontal": {
+                      "Alignment": "0",
+                      "DecimalPosition": "-10000",
+                      "InternalId": "L_9zkOJBhU21EWVQU9VUyw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAlignmentHorizontal"
+                    },
+                    "AlignmentVertical": "0",
+                    "Contents": "\"Genutzt\"",
+                    "Direction": "0",
+                    "ExportAsPicture": "False",
+                    "FixedHeight": "0",
+                    "Wrapping": {
+                      "FlowControl": "False",
+                      "Line": "1",
+                      "Force": "False",
+                      "InternalId": "0H7BWXBag0yLPVAevnwVhw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFieldWrapping"
+                    },
+                    "OptimizeSpaces": "True",
+                    "ConditionalFormatter": [],
+                    "AccessibilityAltText": "",
+                    "Animation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "Color": "LL.Color.White",
+                      "PartialAreaOnly": "",
+                      "Trigger": {
+                        "Trigger": "0",
+                        "TriggerDelay": "0.0",
+                        "InternalId": "hYOsGz3YzUKlGHLtsXkb4A",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+                      },
+                      "InternalId": "Y5U__ooxEUynw212THJ17A",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAnimation"
+                    },
+                    "DrillDownLinks": [],
+                    "XhtmlAnimation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "TriggerDelay": "0.0",
+                      "InternalId": "qfgJv_Qs2EiYTMKUsdPXtQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+                    },
+                    "LinkUrl": "",
+                    "SortOrders": null,
+                    "HeightIsDeterministic": true,
+                    "Condition": "True",
+                    "Name": "",
+                    "ObjectType": "",
+                    "Width": "32000",
+                    "InternalId": "39tTaBTtF0Ce-QS_R9_Igw",
+                    "InternalObjectType": "Text",
+                    "ObjectTypeForPropertyGrid": "TableFieldText"
+                  },
+                  {
+                    "$type": "text",
+                    "Filling": {
+                      "Bitmap": {
+                        "EmbeddedContents": "",
+                        "Mode": "0",
+                        "Formula": "",
+                        "Variable": "",
+                        "FileInfo": {
+                          "FileNameIsRelative": "False",
+                          "FileName": "",
+                          "InternalId": "0bPFL9IW3E_rYu2MSgxvZA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDrawingFileInfo"
+                        },
+                        "Display": {
+                          "OriginalSize": "False",
+                          "Alignment": "0",
+                          "Isotropic": "True",
+                          "InternalId": "R-NS9RaPZkCBV6iJbFmtkA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDisplay"
+                        },
+                        "SaveAsImage": "",
+                        "Embedded": "False",
+                        "InternalId": "_EXDg64sf0ibzNtsp4J81A",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyDrawingContents"
+                      },
+                      "Pattern": "1",
+                      "Color2": "LL.Color.White",
+                      "Color3": "LL.Color.White",
+                      "Alpha": "50",
+                      "Style": "0",
+                      "Color": "LL.Scheme.BackgroundColor0",
+                      "InternalId": "JMYTwDBVv0SCx9Br9T9mGg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFillingWithBitmap"
+                    },
+                    "Font": {
+                      "Default": "True",
+                      "Bold": "Null()",
+                      "Color": "Null()",
+                      "FaceName": "Null()",
+                      "GdiCharSet": "Null()",
+                      "Italic": "Null()",
+                      "Size": "Null()",
+                      "Strikeout": "Null()",
+                      "Underline": "Null()",
+                      "Width": "Null()",
+                      "InternalId": "iRSEfNDgfUWH_MxTAuAjGw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                    },
+                    "Frame": {
+                      "Default": "True",
+                      "Layout": "1",
+                      "Left": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "rXgp7lcP0UGWFhfXQubo-A",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "SbdYrvXaDUyNvLsUscVMug",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Top": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "aAmssRaOyk6Y8wnTkm_ETg",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "fKwiFe476U6rtP6Rj8sICw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Right": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "cZNBeo58Y0iSGArUVYKZuA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "7ruErSi6IEmtrSSgpzy0tg",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Bottom": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "YGIDdxXW4kWAI9XjLczAcQ",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "DKAWRHG8DECIvu4LyMc2Uw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "InternalId": "JyHCEPo9VU6Qy3CV6b8Ofw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFrameExt"
+                    },
+                    "OutputFormatter": {
+                      "FormatterType": "",
+                      "SampleText": "Without",
+                      "InternalId": "T24_T4DIsEWNuTFV8cNtSQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+                    },
+                    "Adjusted": "False",
+                    "LineSpacing": "0",
+                    "AlignmentHorizontal": {
+                      "Alignment": "0",
+                      "DecimalPosition": "-10000",
+                      "InternalId": "up1SgLKHPkaFIcaLdSc3Aw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAlignmentHorizontal"
+                    },
+                    "AlignmentVertical": "0",
+                    "Contents": "\"\"",
+                    "Direction": "0",
+                    "ExportAsPicture": "False",
+                    "FixedHeight": "0",
+                    "Wrapping": {
+                      "FlowControl": "False",
+                      "Line": "1",
+                      "Force": "False",
+                      "InternalId": "xvwU94H9okmH-xpHr0EkUg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFieldWrapping"
+                    },
+                    "OptimizeSpaces": "True",
+                    "ConditionalFormatter": [],
+                    "AccessibilityAltText": "",
+                    "Animation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "Color": "LL.Color.White",
+                      "PartialAreaOnly": "",
+                      "Trigger": {
+                        "Trigger": "0",
+                        "TriggerDelay": "0.0",
+                        "InternalId": "GkSVJWEueUGKtV5BHV2KtA",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+                      },
+                      "InternalId": "AzfngkjGl0SxFvsORcZq6w",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAnimation"
+                    },
+                    "DrillDownLinks": [],
+                    "XhtmlAnimation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "TriggerDelay": "0.0",
+                      "InternalId": "uIodTSLqBEaBaGlA1BwQ3A",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+                    },
+                    "LinkUrl": "",
+                    "SortOrders": null,
+                    "HeightIsDeterministic": true,
+                    "Condition": "True",
+                    "Name": "",
+                    "ObjectType": "",
+                    "Width": "34000",
+                    "InternalId": "mqGb0LR74kKilH9v2fFQ7Q",
+                    "InternalObjectType": "Text",
+                    "ObjectTypeForPropertyGrid": "TableFieldText"
+                  },
+                  {
+                    "$type": "text",
+                    "Filling": {
+                      "Bitmap": {
+                        "EmbeddedContents": "",
+                        "Mode": "0",
+                        "Formula": "",
+                        "Variable": "",
+                        "FileInfo": {
+                          "FileNameIsRelative": "False",
+                          "FileName": "",
+                          "InternalId": "H1_HzcklUUKgyIjGqg35mg",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDrawingFileInfo"
+                        },
+                        "Display": {
+                          "OriginalSize": "False",
+                          "Alignment": "0",
+                          "Isotropic": "True",
+                          "InternalId": "UouQsrDjTE6JwAik91CmrQ",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDisplay"
+                        },
+                        "SaveAsImage": "",
+                        "Embedded": "False",
+                        "InternalId": "RI1qWqJ_z0S0xMyMfkfyYA",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyDrawingContents"
+                      },
+                      "Pattern": "1",
+                      "Color2": "LL.Color.White",
+                      "Color3": "LL.Color.White",
+                      "Alpha": "50",
+                      "Style": "0",
+                      "Color": "LL.Scheme.BackgroundColor0",
+                      "InternalId": "OcvG2ns0GkOhzVJ68yYVNg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFillingWithBitmap"
+                    },
+                    "Font": {
+                      "Default": "True",
+                      "Bold": "Null()",
+                      "Color": "Null()",
+                      "FaceName": "Null()",
+                      "GdiCharSet": "Null()",
+                      "Italic": "Null()",
+                      "Size": "Null()",
+                      "Strikeout": "Null()",
+                      "Underline": "Null()",
+                      "Width": "Null()",
+                      "InternalId": "OHeF-uuGN0Shb3Tf9xuJ5A",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                    },
+                    "Frame": {
+                      "Default": "True",
+                      "Layout": "1",
+                      "Left": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "h_IoEi9jjkCvTLKvGCQ7gg",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "A_bRaoXN10iPGQ4ufXrf-Q",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Top": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "KLZ9yKzTREWjnTaVzsONMg",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "1f8DCkwBxUK9Hm_TTR88Cw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Right": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "50SY6YKp-EucSjQbhF6bRg",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "EuoGKlb2B0enDPbMdVIY0g",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Bottom": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "z7GEjaaEGEeAln78OCrDDA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "Cgjo0f6zn0me7tQpaATdRw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "InternalId": "Oi1QBzoOtEyFUJvcW2kLuA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFrameExt"
+                    },
+                    "OutputFormatter": {
+                      "FormatterType": "",
+                      "SampleText": "Without",
+                      "InternalId": "aeZgW5K7T0ySZwWbwnQUPg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+                    },
+                    "Adjusted": "False",
+                    "LineSpacing": "0",
+                    "AlignmentHorizontal": {
+                      "Alignment": "0",
+                      "DecimalPosition": "-10000",
+                      "InternalId": "S9kh3Z_1jU6NATD7ttXsKg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAlignmentHorizontal"
+                    },
+                    "AlignmentVertical": "0",
+                    "Contents": "\"\"",
+                    "Direction": "0",
+                    "ExportAsPicture": "False",
+                    "FixedHeight": "0",
+                    "Wrapping": {
+                      "FlowControl": "False",
+                      "Line": "1",
+                      "Force": "False",
+                      "InternalId": "8uY3UOHzrk_fzAynQwuBOg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFieldWrapping"
+                    },
+                    "OptimizeSpaces": "True",
+                    "ConditionalFormatter": [],
+                    "AccessibilityAltText": "",
+                    "Animation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "Color": "LL.Color.White",
+                      "PartialAreaOnly": "",
+                      "Trigger": {
+                        "Trigger": "0",
+                        "TriggerDelay": "0.0",
+                        "InternalId": "_GL6DSC7ZkyfKJaoRt2p_w",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+                      },
+                      "InternalId": "pkJJC2R9G0i0jpTAMTLXfQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAnimation"
+                    },
+                    "DrillDownLinks": [],
+                    "XhtmlAnimation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "TriggerDelay": "0.0",
+                      "InternalId": "CRCCASLCxE6D3tQ6hNku6g",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+                    },
+                    "LinkUrl": "",
+                    "SortOrders": null,
+                    "HeightIsDeterministic": true,
+                    "Condition": "True",
+                    "Name": "",
+                    "ObjectType": "",
+                    "Width": "47000",
+                    "InternalId": "-B3wEZBxEU6ak_RkPlMSdw",
+                    "InternalObjectType": "Text",
+                    "ObjectTypeForPropertyGrid": "TableFieldText"
+                  },
+                  {
+                    "$type": "text",
+                    "Filling": {
+                      "Bitmap": {
+                        "EmbeddedContents": "",
+                        "Mode": "0",
+                        "Formula": "",
+                        "Variable": "",
+                        "FileInfo": {
+                          "FileNameIsRelative": "False",
+                          "FileName": "",
+                          "InternalId": "aBtVGHTsLUanMy4O04orqA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDrawingFileInfo"
+                        },
+                        "Display": {
+                          "OriginalSize": "False",
+                          "Alignment": "0",
+                          "Isotropic": "True",
+                          "InternalId": "hKt33mJWHEWBGnFsnoeg2A",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDisplay"
+                        },
+                        "SaveAsImage": "",
+                        "Embedded": "False",
+                        "InternalId": "eMKhZVfvI0OKPx8EOUL_Rg",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyDrawingContents"
+                      },
+                      "Pattern": "1",
+                      "Color2": "LL.Color.White",
+                      "Color3": "LL.Color.White",
+                      "Alpha": "50",
+                      "Style": "0",
+                      "Color": "LL.Scheme.BackgroundColor0",
+                      "InternalId": "fVlTSKNdYka0W8IhMQsEIQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFillingWithBitmap"
+                    },
+                    "Font": {
+                      "Default": "True",
+                      "Bold": "Null()",
+                      "Color": "Null()",
+                      "FaceName": "Null()",
+                      "GdiCharSet": "Null()",
+                      "Italic": "Null()",
+                      "Size": "Null()",
+                      "Strikeout": "Null()",
+                      "Underline": "Null()",
+                      "Width": "Null()",
+                      "InternalId": "sw_s7KAD3ky8FvWI29RGOQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                    },
+                    "Frame": {
+                      "Default": "True",
+                      "Layout": "1",
+                      "Left": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "TPhMHCkGtkSno8kNgDgM9g",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "mR3zbc7A0UOmlThpT1p2dA",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Top": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "xfKe9tmETkeNhvxGDr5XaQ",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "OGy6TxGL1EaRRb7kqXwchQ",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Right": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "gmDq9p96NEm-wI-rmdxd8g",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "GQ7IgFO85E_KEZiYY27QCg",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Bottom": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "hCO51Wot4EWMSm36DtorSw",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "5Gs0qEJ4HUy-cSM2Y-w0fA",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "InternalId": "midgTMM9JkSYADAi8MHMsQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFrameExt"
+                    },
+                    "OutputFormatter": {
+                      "FormatterType": "",
+                      "SampleText": "Without",
+                      "InternalId": "S33YzX1egkGeFL6T3R0itA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+                    },
+                    "Adjusted": "False",
+                    "LineSpacing": "0",
+                    "AlignmentHorizontal": {
+                      "Alignment": "0",
+                      "DecimalPosition": "-10000",
+                      "InternalId": "ddwFlChNJUu23UhVM9ySVg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAlignmentHorizontal"
+                    },
+                    "AlignmentVertical": "0",
+                    "Contents": "\"\"",
+                    "Direction": "0",
+                    "ExportAsPicture": "False",
+                    "FixedHeight": "0",
+                    "Wrapping": {
+                      "FlowControl": "False",
+                      "Line": "1",
+                      "Force": "False",
+                      "InternalId": "p_M3CcePTUiLDDcAlA8fTg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFieldWrapping"
+                    },
+                    "OptimizeSpaces": "True",
+                    "ConditionalFormatter": [],
+                    "AccessibilityAltText": "",
+                    "Animation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "Color": "LL.Color.White",
+                      "PartialAreaOnly": "",
+                      "Trigger": {
+                        "Trigger": "0",
+                        "TriggerDelay": "0.0",
+                        "InternalId": "W3rSIH3040KWMExgrnl7Zw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+                      },
+                      "InternalId": "RTYn2vlgsEaPwYjG8zlstA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAnimation"
+                    },
+                    "DrillDownLinks": [],
+                    "XhtmlAnimation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "TriggerDelay": "0.0",
+                      "InternalId": "gSnb_dWLbEmrgD99LrS7RA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+                    },
+                    "LinkUrl": "",
+                    "SortOrders": null,
+                    "HeightIsDeterministic": true,
+                    "Condition": "True",
+                    "Name": "",
+                    "ObjectType": "",
+                    "Width": "40000",
+                    "InternalId": "jfCMwMFHZUq1ZPnQHVMaIw",
+                    "InternalObjectType": "Text",
+                    "ObjectTypeForPropertyGrid": "TableFieldText"
+                  },
+                  {
+                    "$type": "text",
+                    "Filling": {
+                      "Bitmap": {
+                        "EmbeddedContents": "",
+                        "Mode": "0",
+                        "Formula": "",
+                        "Variable": "",
+                        "FileInfo": {
+                          "FileNameIsRelative": "False",
+                          "FileName": "",
+                          "InternalId": "VDwdhqiOAEqurb03WvnLfw",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDrawingFileInfo"
+                        },
+                        "Display": {
+                          "OriginalSize": "False",
+                          "Alignment": "0",
+                          "Isotropic": "True",
+                          "InternalId": "shaI2M9AdEulJ1lYgNE7nQ",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyDisplay"
+                        },
+                        "SaveAsImage": "",
+                        "Embedded": "False",
+                        "InternalId": "dbu3f8ZXSUaNGLtb47tUHg",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyDrawingContents"
+                      },
+                      "Pattern": "1",
+                      "Color2": "LL.Color.White",
+                      "Color3": "LL.Color.White",
+                      "Alpha": "50",
+                      "Style": "0",
+                      "Color": "LL.Scheme.BackgroundColor0",
+                      "InternalId": "JQU5ZrSGY0OFH79Q_6RqzQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFillingWithBitmap"
+                    },
+                    "Font": {
+                      "Default": "True",
+                      "Bold": "Null()",
+                      "Color": "Null()",
+                      "FaceName": "Null()",
+                      "GdiCharSet": "Null()",
+                      "Italic": "Null()",
+                      "Size": "Null()",
+                      "Strikeout": "Null()",
+                      "Underline": "Null()",
+                      "Width": "Null()",
+                      "InternalId": "1diLmN7I8UqzskUjQ3vvLg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                    },
+                    "Frame": {
+                      "Default": "True",
+                      "Layout": "1",
+                      "Left": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "Xx1FhBBly0isx8pAqlOhxA",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "soTf83_lgEqgM5-7qEa9MQ",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Top": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "aFrRVI0wl0W0gLsrUDHgtQ",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "I1_rlPMOzEeVGSfIHSA3HQ",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Right": {
+                        "Space": "1000",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "Bxw71FnvKk_bXHE97pCKnw",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "I89ujaqnn0eMVAnzHTW5mg",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "Bottom": {
+                        "Space": "500",
+                        "Line": {
+                          "Visible": "True",
+                          "Color": "RGB(180,180,180)",
+                          "LineType": "0",
+                          "Width": "0",
+                          "InternalId": "MeqvnHYS7kuou0_Dfayw4w",
+                          "InternalObjectType": "",
+                          "ObjectTypeForPropertyGrid": "PropertyLine"
+                        },
+                        "InternalId": "KfveNdskkUW9rQnDS2QE_Q",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+                      },
+                      "InternalId": "F4_Puc1Nr0CckqjBWH6G6g",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFrameExt"
+                    },
+                    "OutputFormatter": {
+                      "FormatterType": "",
+                      "SampleText": "Without",
+                      "InternalId": "vNs93tVbp0aFbVh4dTcmiw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyOutputFormatterBase"
+                    },
+                    "Adjusted": "False",
+                    "LineSpacing": "0",
+                    "AlignmentHorizontal": {
+                      "Alignment": "0",
+                      "DecimalPosition": "-10000",
+                      "InternalId": "NRby0JcbL0WL7aC-sHH-lQ",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAlignmentHorizontal"
+                    },
+                    "AlignmentVertical": "0",
+                    "Contents": "GenutzteMenge",
+                    "Direction": "0",
+                    "ExportAsPicture": "False",
+                    "FixedHeight": "0",
+                    "Wrapping": {
+                      "FlowControl": "False",
+                      "Line": "1",
+                      "Force": "False",
+                      "InternalId": "BQfkIi9k5kqcZTgssRSliw",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyFieldWrapping"
+                    },
+                    "OptimizeSpaces": "True",
+                    "ConditionalFormatter": [],
+                    "AccessibilityAltText": "",
+                    "Animation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "Color": "LL.Color.White",
+                      "PartialAreaOnly": "",
+                      "Trigger": {
+                        "Trigger": "0",
+                        "TriggerDelay": "0.0",
+                        "InternalId": "P2ER5m753UqeB--MHw2Rnw",
+                        "InternalObjectType": "",
+                        "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+                      },
+                      "InternalId": "vw5oU0YSykyskYYZb8TMSg",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyAnimation"
+                    },
+                    "DrillDownLinks": [],
+                    "XhtmlAnimation": {
+                      "Animation": "\"\"",
+                      "AnimationTime": "1.0",
+                      "TriggerDelay": "0.0",
+                      "InternalId": "5oVJL7Kjmk_6NVX-pH3lpA",
+                      "InternalObjectType": "",
+                      "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+                    },
+                    "LinkUrl": "",
+                    "SortOrders": null,
+                    "HeightIsDeterministic": true,
+                    "Condition": "True",
+                    "Name": "",
+                    "ObjectType": "",
+                    "Width": "27000",
+                    "InternalId": "-D7xWkjdxESM9erldJPUtQ",
+                    "InternalObjectType": "Text",
+                    "ObjectTypeForPropertyGrid": "TableFieldText"
+                  }
+                ],
+                "IndexBookmark": {
+                  "Level": "0",
+                  "Text": "",
+                  "InternalId": "eIXNs5XWtESwYqzMQAixJA",
+                  "InternalObjectType": "",
+                  "ObjectTypeForPropertyGrid": "PropertyBookmark"
+                },
+                "Anchor": {
+                  "Contents": "0",
+                  "ToTop": "True",
+                  "InternalId": "DDJIsr6wxUWFvM7vrGuXzw",
+                  "InternalObjectType": "",
+                  "ObjectTypeForPropertyGrid": "PropertyAnchor"
+                },
+                "Name": "",
+                "Condition": "LastFooterThisTable()",
+                "DisplayInDesigner": "True",
+                "ReservedSpace": {
+                  "Left": "0",
+                  "Top": "0",
+                  "Right": "0",
+                  "Bottom": "0",
+                  "InternalId": "Y_YdEA_EZ0m9ix4U0cbojw",
+                  "InternalObjectType": "",
+                  "ObjectTypeForPropertyGrid": "PropertyReservedSpace"
+                },
+                "DefaultFont": {
+                  "Default": "True",
+                  "Bold": "Null()",
+                  "Color": "Null()",
+                  "FaceName": "Null()",
+                  "GdiCharSet": "Null()",
+                  "Italic": "Null()",
+                  "Size": "Null()",
+                  "Strikeout": "Null()",
+                  "Underline": "Null()",
+                  "Width": "Null()",
+                  "InternalId": "8u-_KkzvzUadk2aosmqSLA",
+                  "InternalObjectType": "",
+                  "ObjectTypeForPropertyGrid": "PropertyFontExt"
+                },
+                "Bookmark": {
+                  "Level": "0",
+                  "Text": "",
+                  "InternalId": "RubyqfR2_kq-0W7I1oAgdw",
+                  "InternalObjectType": "",
+                  "ObjectTypeForPropertyGrid": "PropertyBookmark"
+                },
+                "InternalId": "6JHwGf7WZEWGjIoQ7i1htQ",
+                "InternalObjectType": "Line",
+                "ObjectTypeForPropertyGrid": "TableLineFooter"
+              }
+            ],
+            "InternalId": "oJhw3WN0tUqN2ZaS5fq8zQ",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyTableLines"
+          },
+          "LineOptions": {
+            "Footer": {
+              "KeepTogether": {
+                "DataLineDefinitions": false,
+                "IndexedGroups": false,
+                "InternalId": "SEfRSVNCukCxtU3V-bv4ww",
+                "InternalObjectType": "",
+                "ObjectTypeForPropertyGrid": "PropertyKeepTogether"
+              },
+              "InternalId": "GKvcrMm-6EWKs-vZ9pFqZA",
+              "InternalObjectType": "",
+              "ObjectTypeForPropertyGrid": "PropertyFooterLinesOptions"
+            },
+            "GroupFooter": {
+              "AlsoOnEmptyGroup": "False",
+              "KeepTogether": "False",
+              "InternalId": "4veO1Lv5fka7pVXV1-qGag",
+              "InternalObjectType": "",
+              "ObjectTypeForPropertyGrid": "PropertyGroupFooterLinesOptions"
+            },
+            "GroupHeader": {
+              "ConcatNextDataLine": "True",
+              "KeepTogether": "False",
+              "InternalId": "brgXGWH9OEqmetnaxddzmg",
+              "InternalObjectType": "",
+              "ObjectTypeForPropertyGrid": "PropertyGroupHeaderLinesOptions"
+            },
+            "Data": {
+              "KeepTogether": {
+                "DataLineDefinitions": true,
+                "IndexedGroups": false,
+                "InternalId": "oUOvV7i7oE670TxPAZyqMQ",
+                "InternalObjectType": "",
+                "ObjectTypeForPropertyGrid": "PropertyKeepTogether"
+              },
+              "KeepTogetherDataLine": "0",
+              "Suppress": "False",
+              "ForceSumCalculation": "True",
+              "ZebraPattern": {
+                "Pattern": "1",
+                "Color2": "LL.Color.White",
+                "Color3": "LL.Color.White",
+                "Alpha": "50",
+                "Style": "1",
+                "Color": "LL.Scheme.BackgroundColor0",
+                "InternalId": "Bb4fPiasCUm2o4PGy1UBIg",
+                "InternalObjectType": "",
+                "ObjectTypeForPropertyGrid": "PropertyFillingExt"
+              },
+              "InternalId": "IrvDXkyAgESWbicNXFQjFQ",
+              "InternalObjectType": "",
+              "ObjectTypeForPropertyGrid": "PropertyDataLinesOptions"
+            },
+            "InternalId": "csEwMKd33UWh3yeh95Vr_A",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyLineOptions"
+          },
+          "Expandable": false,
+          "PageBreakCondition": "False",
+          "DefaultFrame": {
+            "Layout": "1",
+            "Left": {
+              "Space": "1000",
+              "Line": {
+                "Visible": "True",
+                "Color": "RGB(180,180,180)",
+                "LineType": "0",
+                "Width": "0",
+                "InternalId": "q5Yqew7atEiieDFT3T8Nmg",
+                "InternalObjectType": "",
+                "ObjectTypeForPropertyGrid": "PropertyLine"
+              },
+              "InternalId": "ceXkdxFS3EKXeasQXIZJuQ",
+              "InternalObjectType": "",
+              "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+            },
+            "Top": {
+              "Space": "500",
+              "Line": {
+                "Visible": "True",
+                "Color": "RGB(180,180,180)",
+                "LineType": "0",
+                "Width": "0",
+                "InternalId": "M3TiOCy9QUqseT9NY2UcSQ",
+                "InternalObjectType": "",
+                "ObjectTypeForPropertyGrid": "PropertyLine"
+              },
+              "InternalId": "s0dSe_gfgUa4R6zCfPahEw",
+              "InternalObjectType": "",
+              "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+            },
+            "Right": {
+              "Space": "1000",
+              "Line": {
+                "Visible": "True",
+                "Color": "RGB(180,180,180)",
+                "LineType": "0",
+                "Width": "0",
+                "InternalId": "iD2pQQiHEUW2C79qWVuLzw",
+                "InternalObjectType": "",
+                "ObjectTypeForPropertyGrid": "PropertyLine"
+              },
+              "InternalId": "HRCNun_aNkSmxekFI6U3AQ",
+              "InternalObjectType": "",
+              "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+            },
+            "Bottom": {
+              "Space": "500",
+              "Line": {
+                "Visible": "True",
+                "Color": "RGB(180,180,180)",
+                "LineType": "0",
+                "Width": "0",
+                "InternalId": "g-Fefs8V4U232CkrfdndeQ",
+                "InternalObjectType": "",
+                "ObjectTypeForPropertyGrid": "PropertyLine"
+              },
+              "InternalId": "kkxuYVed1UO80t4cPi3_Ig",
+              "InternalObjectType": "",
+              "ObjectTypeForPropertyGrid": "PropertyFrameLine"
+            },
+            "InternalId": "qaTxeRWZ50eoZuwfzUHIvA",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyFrame"
+          },
+          "Frame": {
+            "Layout": "0",
+            "Left": {
+              "Line": {
+                "Visible": "False",
+                "Color": "LL.Color.Black",
+                "LineType": "0",
+                "Width": "0",
+                "InternalId": "9WM7yUfpKEuIuU-4dWeXAQ",
+                "InternalObjectType": "",
+                "ObjectTypeForPropertyGrid": "PropertyLine"
+              },
+              "InternalId": "63ZPc8C8-UukpTaStEGBcg",
+              "InternalObjectType": "",
+              "ObjectTypeForPropertyGrid": "PropertyFrameLineBase"
+            },
+            "Top": {
+              "Line": {
+                "Visible": "False",
+                "Color": "LL.Color.Black",
+                "LineType": "0",
+                "Width": "0",
+                "InternalId": "lxiwSVv7JUCWWbr_4G6bNg",
+                "InternalObjectType": "",
+                "ObjectTypeForPropertyGrid": "PropertyLine"
+              },
+              "InternalId": "8VXyDLtK4kuMYkRcQ2ei2A",
+              "InternalObjectType": "",
+              "ObjectTypeForPropertyGrid": "PropertyFrameLineBase"
+            },
+            "Right": {
+              "Line": {
+                "Visible": "False",
+                "Color": "LL.Color.Black",
+                "LineType": "0",
+                "Width": "0",
+                "InternalId": "29eIxjQ_50KAEW78zG8v1g",
+                "InternalObjectType": "",
+                "ObjectTypeForPropertyGrid": "PropertyLine"
+              },
+              "InternalId": "Muh8CxphykmW8vwz939HuA",
+              "InternalObjectType": "",
+              "ObjectTypeForPropertyGrid": "PropertyFrameLineBase"
+            },
+            "Bottom": {
+              "Line": {
+                "Visible": "False",
+                "Color": "LL.Color.Black",
+                "LineType": "0",
+                "Width": "0",
+                "InternalId": "pTsa7IbJZkqMwcwrcIbkgw",
+                "InternalObjectType": "",
+                "ObjectTypeForPropertyGrid": "PropertyLine"
+              },
+              "InternalId": "wyMU-Z1W806qSTfVpQdxdg",
+              "InternalObjectType": "",
+              "ObjectTypeForPropertyGrid": "PropertyFrameLineBase"
+            },
+            "InternalId": "lAfRC0GHpEmrei63qjAyjw",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyFrameWithoutSpacing"
+          },
+          "Filling": {
+            "Bitmap": {
+              "EmbeddedContents": "",
+              "Mode": "0",
+              "Formula": "",
+              "Variable": "",
+              "FileInfo": {
+                "FileNameIsRelative": "False",
+                "FileName": "",
+                "InternalId": "FVEktpjkEEaI1LqfpVESSw",
+                "InternalObjectType": "",
+                "ObjectTypeForPropertyGrid": "PropertyDrawingFileInfo"
+              },
+              "Display": {
+                "OriginalSize": "False",
+                "Alignment": "0",
+                "Isotropic": "True",
+                "InternalId": "DAQag2VncES9qzkjZM6OTw",
+                "InternalObjectType": "",
+                "ObjectTypeForPropertyGrid": "PropertyDisplay"
+              },
+              "SaveAsImage": "",
+              "Embedded": "False",
+              "InternalId": "tdft1DXSh0mChbRIBV7jpg",
+              "InternalObjectType": "",
+              "ObjectTypeForPropertyGrid": "PropertyDrawingContents"
+            },
+            "Pattern": "1",
+            "Color2": "LL.Color.White",
+            "Color3": "LL.Color.White",
+            "Alpha": "50",
+            "Style": "0",
+            "Color": "LL.Color.LightGray",
+            "InternalId": "e_YHVZG25ESf-63zy7xeRA",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyFillingWithBitmap"
+          },
+          "FixedSize": {
+            "Enabled": "False",
+            "FillGap": "False",
+            "InternalId": "FcUOaN-MFUy04YOIg-qP1Q",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyFixedSize"
+          },
+          "ShowSeparatorTickmarks": "True",
+          "SortOrderId": "",
+          "DesignScheme": "\"PROJECT\"",
+          "SubItems": [],
+          "TableId": "Ausgabezeile",
+          "RelationId": "",
+          "UUID": "",
+          "Columns": {
+            "Count": "0",
+            "Distance": "1000",
+            "ColumnBreakCondition": "False",
+            "ColumnBreakBefore": "False",
+            "FillHorizontally": "False",
+            "InternalId": "2AzqltAjAUKE_QcUZ7SeBA",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyColumns"
+          },
+          "Animation": {
+            "Animation": "\"\"",
+            "AnimationTime": "1.0",
+            "Color": "LL.Color.White",
+            "PartialAreaOnly": "",
+            "Trigger": {
+              "Trigger": "0",
+              "TriggerDelay": "0.0",
+              "InternalId": "IJp9oDBj_Uuadud9WJQOig",
+              "InternalObjectType": "",
+              "ObjectTypeForPropertyGrid": "PropertyAnimationTrigger"
+            },
+            "InternalId": "Fz4GTUKCKEKrKZltZmrIMA",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyAnimation"
+          },
+          "XhtmlAnimation": {
+            "Animation": "\"\"",
+            "AnimationTime": "1.0",
+            "TriggerDelay": "0.0",
+            "InternalId": "iLTBl0S4xUOtuPAkZbLk3g",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+          },
+          "PageBreakOptions": {
+            "ResetPageNumberOption": "0",
+            "BreakBefore": "False",
+            "InternalId": "DpixHunByUWI6UKmlnMD6A",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PageBreakOptions"
+          },
+          "Bookmark": {
+            "Level": "0",
+            "Text": "",
+            "InternalId": "0-ik8AtQO06PpQ8inpdCVA",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyBookmark"
+          },
+          "DistanceBottom": "0",
+          "IndexBookmark": {
+            "Level": "0",
+            "Text": "",
+            "InternalId": "umtP0azCzUeA3EgUAtnJUA",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyBookmark"
+          },
+          "Filter": "True",
+          "DistanceTop": "0",
+          "Condition": "True",
+          "Name": "",
+          "DisplayNameForUI": "",
+          "InternalId": "1fLIxK3pAEWB-Rw2DMBddw",
+          "InternalObjectType": "Table",
+          "ObjectTypeForPropertyGrid": "SubItemTable"
+        }
+      ],
+      "DefaultColumns": {
+        "Count": "1",
+        "Distance": "1000",
+        "InternalId": "oozyKJ68lkSwtZTr9k0_cA",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyDefaultColumns"
+      },
+      "LinkUrl": "",
+      "AllowPageBreak": "True",
+      "BreakBefore": "False",
+      "AccessibilityAltText": "",
+      "Condition": "True",
+      "IssueCondition": "",
+      "Locked": "False",
+      "Bookmark": {
+        "Level": "0",
+        "Text": "",
+        "InternalId": "RFqMyFOEBEmHP5D-fgMYIg",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyBookmark"
+      },
+      "IndexBookmark": {
+        "Level": "0",
+        "Text": "",
+        "InternalId": "4Ga60l7Fr0aRsKu8FurAyg",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyBookmark"
+      },
+      "ReadOnly": "False",
+      "UUID": "dfaWfBpT1E2UAKuMtmlWUw",
+      "LinkUUID": "",
+      "LayerId": 0,
+      "GroupId": 0,
+      "LinkMode": 32,
+      "Name": "",
+      "Selected": "True",
+      "Position": {
+        "Left": "15000",
+        "Top": "39000",
+        "Width": "180000",
+        "Height": "232000",
+        "InternalId": "foyEWhz9mE6lEVVX3LfZ9A",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyRect"
+      },
+      "Animation": null,
+      "XhtmlAnimation": {
+        "Animation": "\"\"",
+        "AnimationTime": "1.0",
+        "TriggerDelay": "0.0",
+        "InternalId": "RhInEVTrJk__DJsw3J0DlQ",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyXhtmlAnimation"
+      },
+      "TemplateUUID": "",
+      "InternalId": "Fc5wIH0RCUKqdzlKKAFuzQ",
+      "InternalObjectType": "ReportContainer",
+      "ObjectTypeForPropertyGrid": "ObjectReportContainer"
+    }
+  ],
+  "ProjectTemplates": [],
+  "PageRanges": "",
+  "ProjectParameters": [
+    {
+      "Name": "LL.PrintJobLCID",
+      "ParameterType": 0,
+      "Contents": "",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "7L3XFvJeGkCZnm2WfkJI3A",
+      "InternalObjectType": "LL.PrintJobLCID",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    },
+    {
+      "Name": "LL.SlideShow.TransformationID",
+      "ParameterType": 4,
+      "Contents": "",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "g53owEG_nkOo4MptWRSQaw",
+      "InternalObjectType": "LL.SlideShow.TransformationID",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    },
+    {
+      "Name": "LL.ProjectDescription",
+      "ParameterType": 0,
+      "Contents": "List & Label Project File",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "KbTh5G_cyUWxkRdk4eYuWw",
+      "InternalObjectType": "LL.ProjectDescription",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    },
+    {
+      "Name": "LL.PageCondition",
+      "ParameterType": 0,
+      "Contents": "",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "335Tq8noIEixx8_AcB9jfw",
+      "InternalObjectType": "LL.PageCondition",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    },
+    {
+      "Name": "LL.MultiPassCount",
+      "ParameterType": 0,
+      "Contents": "1",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "m9LeHL_0qUSRCWy4StNnRg",
+      "InternalObjectType": "LL.MultiPassCount",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    },
+    {
+      "Name": "LL.MultiPassCondition",
+      "ParameterType": 0,
+      "Contents": "",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "SxWbOuaAQEe3g1mOYy3N6w",
+      "InternalObjectType": "LL.MultiPassCondition",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    },
+    {
+      "Name": "LL.MinPageCount",
+      "ParameterType": 0,
+      "Contents": "1",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "9OW3Xwrr606zbAstZoZ_tg",
+      "InternalObjectType": "LL.MinPageCount",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    },
+    {
+      "Name": "LL.MAIL.To",
+      "ParameterType": 0,
+      "Contents": "",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "O7O484O2GUuScCJDa2tVzw",
+      "InternalObjectType": "LL.MAIL.To",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    },
+    {
+      "Name": "LL.MAIL.Subject",
+      "ParameterType": 0,
+      "Contents": "",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "GMh4EQl9eEOENH8VJcY6QA",
+      "InternalObjectType": "LL.MAIL.Subject",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    },
+    {
+      "Name": "LL.MAIL.ReplyTo",
+      "ParameterType": 0,
+      "Contents": "",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "UlqaP_26JUyq2deQYWK0KA",
+      "InternalObjectType": "LL.MAIL.ReplyTo",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    },
+    {
+      "Name": "LL.MAIL.From",
+      "ParameterType": 0,
+      "Contents": "",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "fE4wm233D0W0BwjhM-K1TQ",
+      "InternalObjectType": "LL.MAIL.From",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    },
+    {
+      "Name": "LL.MAIL.CC",
+      "ParameterType": 0,
+      "Contents": "",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "Jaqw5_FVEk6vcZppWYl0uw",
+      "InternalObjectType": "LL.MAIL.CC",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    },
+    {
+      "Name": "LL.MAIL.BCC",
+      "ParameterType": 0,
+      "Contents": "",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "gIxmbh5ee0eT5NjC7psnBQ",
+      "InternalObjectType": "LL.MAIL.BCC",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    },
+    {
+      "Name": "LL.IssueCount",
+      "ParameterType": 0,
+      "Contents": "1",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "NbUuXj8YtEWOZCWpt7qoSw",
+      "InternalObjectType": "LL.IssueCount",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    },
+    {
+      "Name": "LL.EmbedDrilldownReports",
+      "ParameterType": 0,
+      "Contents": "False",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "EWuMtJ4rN0KCXAilPFJidA",
+      "InternalObjectType": "LL.EmbedDrilldownReports",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    },
+    {
+      "Name": "LL.EmbeddedFonts",
+      "ParameterType": 0,
+      "Contents": "",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "ce_2_4BoKkCa2eWaXcmnZg",
+      "InternalObjectType": "LL.EmbeddedFonts",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    },
+    {
+      "Name": "LL.DesignScheme",
+      "ParameterType": 0,
+      "Contents": "'COMBIT'",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "Gyd1U2b9nEeCEewLMgy3Tw",
+      "InternalObjectType": "LL.DesignScheme",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    },
+    {
+      "Name": "LL.ActiveLayout",
+      "ParameterType": 0,
+      "Contents": "",
+      "LocalizedName": "",
+      "IsVisible": false,
+      "InternalId": "kFG-46eu-0iiIo57qP0NTg",
+      "InternalObjectType": "LL.ActiveLayout",
+      "ObjectTypeForPropertyGrid": "ProjectParameter"
+    }
+  ],
+  "ProjectType": 2,
+  "Regions": [
+    {
+      "Collate": "0",
+      "IsStandardRegion": "False",
+      "UseForOutput": "True",
+      "Condition": "",
+      "Copies": "1",
+      "Device": {
+        "Name": "",
+        "Devmode": "",
+        "ExtraData": "",
+        "InternalId": "1WieWWinZ0GFri2Ps8XbrA",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyDevice"
+      },
+      "Duplex": "0",
+      "FitPage": "False",
+      "ForcePaperFormat": "True",
+      "Layout": {
+        "PrintOrder": "",
+        "XCount": "",
+        "XDistance": "",
+        "XOffset": "",
+        "XSize": "",
+        "YCount": "",
+        "YDistance": "",
+        "YOffset": "",
+        "YSize": "",
+        "InternalId": "YwsHKW7UfkKn2mYRSQkkKQ",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyLayout"
+      },
+      "Name": "Region",
+      "Paper": {
+        "Format": "9",
+        "Orientation": "1",
+        "Horizontal": "209900",
+        "Vertical": "297000",
+        "Extent": {
+          "Horizontal": "209973",
+          "Vertical": "297011",
+          "InternalId": "GjkeZn-AWUqeAyD2PzUCtA",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertySize"
+        },
+        "PrintableArea": {
+          "Extent": {
+            "Horizontal": "209973",
+            "Vertical": "297011",
+            "InternalId": "dq6uFbrEMkiqvTIGliWb4Q",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyReadOnlySize"
+          },
+          "Offset": {
+            "Horizontal": "209973",
+            "Vertical": "297011",
+            "InternalId": "2Vd6WSV6ZkWV4EGbJzDeFA",
+            "InternalObjectType": "",
+            "ObjectTypeForPropertyGrid": "PropertyReadOnlySize"
+          },
+          "InternalId": "tkrnIhVYCE22abHWevfAPA",
+          "InternalObjectType": "",
+          "ObjectTypeForPropertyGrid": "PropertyPrintableArea"
+        },
+        "InternalId": "qnfiIG66bUGcsxy0Yd7-Tg",
+        "InternalObjectType": "",
+        "ObjectTypeForPropertyGrid": "PropertyPaper"
+      },
+      "SourceTray": "0",
+      "UsePhysicalPaper": "True",
+      "ShowInPrintDialog": "True",
+      "InternalId": "ijt7I1hpaEGdh63Y7Agkjw",
+      "InternalObjectType": "",
+      "ObjectTypeForPropertyGrid": "Region"
+    }
+  ],
+  "ReportSections": {
+    "TableOfContents": {
+      "FileName": "",
+      "Condition": "",
+      "InternalId": "5pmE4VJep0WHQGEECtH9BA",
+      "InternalObjectType": "",
+      "ObjectTypeForPropertyGrid": "PropertyReportSection"
+    },
+    "Index": {
+      "FileName": "",
+      "Condition": "",
+      "InternalId": "C9IonMUYm0CW8RsN39nrRQ",
+      "InternalObjectType": "",
+      "ObjectTypeForPropertyGrid": "PropertyReportSection"
+    },
+    "ReverseSide": {
+      "DuplexReverseSideMode": "",
+      "IssueCondition": "",
+      "SimplexReverseSideMode": "",
+      "FileName": "",
+      "Condition": "",
+      "InternalId": "hZwbFtnNRUCRIQMsH_vkCA",
+      "InternalObjectType": "",
+      "ObjectTypeForPropertyGrid": "PropertyReportSectionReverseSide"
+    },
+    "InternalId": "JbTvNoP9LkGe9Lecn8SK3A",
+    "InternalObjectType": "",
+    "ObjectTypeForPropertyGrid": "PropertyReportSections"
+  },
+  "Settings": {
+    "Created": "<unknown>",
+    "Decimals": "2",
+    "DefaultDestination": "",
+    "FileVersion": "16",
+    "MaxPdfOutlineDepth": "2",
+    "MaxPdfIndexDepth": "3",
+    "Metrics": "3",
+    "DefaultFont": {
+      "Bold": "False",
+      "Color": "0",
+      "FaceName": "DejaVu Sans",
+      "GdiCharSet": "0",
+      "Italic": "False",
+      "Size": "12.000000",
+      "Strikeout": "False",
+      "Underline": "False",
+      "Width": "0",
+      "InternalId": "5xpo9JpCG0KwM3Cu88vA5A",
+      "InternalObjectType": "",
+      "ObjectTypeForPropertyGrid": "PropertyFont"
+    },
+    "RepresentationCodes": {
+      "CondEnd": "187",
+      "CondSep": "166",
+      "CondStart": "171",
+      "ExprSep": "164",
+      "LockNextChar": "8288",
+      "PhantomSpace": "8203",
+      "Ret": "182",
+      "Tab": "247",
+      "InternalId": "GNEHjvwLuEyupraqhBNMHA",
+      "InternalObjectType": "",
+      "ObjectTypeForPropertyGrid": "PropertyRepresentationCodes"
+    },
+    "TextQuoteCodes": {
+      "End": "1",
+      "Start": "1",
+      "InternalId": "wtOlzH7bSEKyHOwEXWoXMw",
+      "InternalObjectType": "",
+      "ObjectTypeForPropertyGrid": "PropertyTextQuoteCodes"
+    },
+    "InternalId": "jOBfxrDqq0ucQgsIwdIiGA",
+    "InternalObjectType": "",
+    "ObjectTypeForPropertyGrid": "PropertySettings"
+  },
+  "SumVariables": [],
+  "UserData": "",
+  "UserDefinedDesignScheme": {
+    "BackgroundColors": [
+      "16514043",
+      "13421772",
+      "5066061",
+      "3355443"
+    ],
+    "ForegroundColors": [
+      "10608060",
+      "4835738",
+      "6661511",
+      "8478187",
+      "12097611",
+      "14005083",
+      "14866091",
+      "10066329",
+      "6710886",
+      "13421772"
+    ],
+    "InternalId": "dAKT2BNh-kC-7LzuXFXONw",
+    "InternalObjectType": "",
+    "ObjectTypeForPropertyGrid": "PropertyUserDefinedDesignScheme"
+  },
+  "UserVariables": [],
+  "ReportParameters": [],
+  "InternalId": "_j-D2_Nt2EegCzjTdB0O1Q",
+  "InternalObjectType": "",
+  "ObjectTypeForPropertyGrid": "ProjectList"
+}

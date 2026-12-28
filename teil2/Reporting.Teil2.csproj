@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="combit.ListLabel32.CrossPlatform" Version="32.0.0" />
+    <PackageReference Include="combit.ListLabel32.CrossPlatform.Export.OpenXml" Version="32.0.0" />
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux" Version="4.151.1" />
+    <PackageReference Include="HarfBuzzSharp.NativeAssets.Linux" Version="14.2.1.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.15" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.15" />
+    <!-- CVE-2026-128145 / GHSA-jhxf-6qff-p2jg: JwtBearer 10.0.15 und 10.0.16 ziehen über
+         Microsoft.IdentityModel.Tokens 8.19.2 transitiv Microsoft.Bcl.Cryptography 10.0.2 (verwundbar bis 10.0.15).
+         Die direkte Referenz hebt nur dieses Paket auf die erste korrigierte Version.
+         Entfernen, sobald JwtBearer bzw. IdentityModel selbst mindestens 10.0.16 verlangt. -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+    <Content Update="vorlagen/**/*.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Update="vorlagen/**/*;seed.sql" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,42 @@
+{
+  "projects": {
+    "abrechnung": {
+      "1.0": {
+        "id": "804f3058-dc86-43ba-85f4-191509605bba",
+        "path": "abrechnung/1.0.json",
+        "sha256": "da276fcc59734978b1359783da3263119b280e6073d6cffd50bb9ca249980acf"
+      },
+      "1.1": {
+        "id": "23a336e4-92f5-4ffc-9a05-4d3e2d044614",
+        "path": "abrechnung/1.1.json",
+        "sha256": "7be9510c0ddc63f3ae1374444d02cf3f92eee1191590149214dc64fb343b69d2"
+      }
+    },
+    "nutzung": {
+      "1.0": {
+        "id": "422dc6cb-b218-48ab-bab9-9b5b94c5b29b",
+        "path": "nutzung/1.0.json",
+        "sha256": "90f3210e769cce402f0b263b6fe3573d32a15c5109288caf0645007883a0883f"
+      },
+      "1.1": {
+        "id": "0e1c2705-b1cd-4232-983b-7cae8c756929",
+        "path": "nutzung/1.1.json",
+        "sha256": "743093589857d3af9fe63fbf4df546c4d94389ecb291aba506da297b293cc38a"
+      }
+    }
+  },
+  "brands": {
+    "nordlicht": {
+      "id": "1a1b4700-1c44-4e16-b9f0-d0047c103159",
+      "path": "signets/nordlicht.png",
+      "sha256": "eacf038bee1034422f86ebe70911d66663c4bea88716879499379a86b3b75cd6",
+      "senderName": "Nordlicht"
+    },
+    "uferwerk": {
+      "id": "afa6d72e-3394-46e5-9f3c-322f42c5f582",
+      "path": "signets/uferwerk.png",
+      "sha256": "df0a32ede784a224d30fad53357e8a0afd67e4625fd6289af7e1b15b4c78b322",
+      "senderName": "Uferwerk"
+    }
+  }
+}

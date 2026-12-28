@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""Build, Start und Abnahmetest des Reporting-Dienstes aus Teil 1 unter Linux."""
+"""Build, Start und Abnahmetests der Reporting-Dienste aus Teil 1 und Teil 2 unter Linux."""
 import argparse
+import base64
+from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager
 from dataclasses import dataclass
 import fcntl
@@ -20,7 +22,7 @@ from urllib.request import ProxyHandler, build_opener
 
 ROOT = Path(__file__).resolve().parent
 STATE = ROOT / ".serie"
-PUBLIC = ("teil1",)
+PUBLIC = ("teil1", "teil2")
 HTTP = build_opener(ProxyHandler({}))
 
 
@@ -44,7 +46,21 @@ class Service:
 SERVICES = {
     "teil1": Service("teil1/listlabel/ReportService.ListLabel.csproj", 5080,
                      "/abrechnungen/K-17/2026-13.pdf", 400),
+    "teil2": Service("teil2/Reporting.Teil2.csproj", 5082, "/healthz"),
 }
+
+
+def secret(name):
+    """Erzeugt einmalig einen lokalen Zufallsschlüssel unter .serie/schluessel/ und liest ihn danach."""
+    folder = STATE / "schluessel"
+    folder.mkdir(mode=0o700, parents=True, exist_ok=True)
+    path = folder / name
+    if not path.exists():
+        value = base64.b64encode(secrets.token_bytes(32)).decode("ascii")
+        with path.open("x", encoding="ascii") as output:
+            output.write(value)
+        path.chmod(0o600)
+    return path.read_text(encoding="ascii").strip()
 
 
 def environment(name):
@@ -53,8 +69,19 @@ def environment(name):
     exclusions.extend(("127.0.0.1", "localhost"))
     env["NO_PROXY"] = env["no_proxy"] = ",".join(dict.fromkeys(host for host in exclusions if host))
     (STATE / name).mkdir(parents=True, exist_ok=True)
-    env["LL_LAYOUT"] = str(ROOT / "teil1/listlabel/Abrechnung.json")
-    env.pop("LL_LAYOUT_EXPORT", None)
+    if name == "teil1":
+        # Teil 1 erhält weder den Schlüssel noch das Datenverzeichnis von Teil 2.
+        env.pop("REPORT_JWT_KEY", None)
+        env.pop("REPORT_DATA_DIR", None)
+        env["LL_LAYOUT"] = str(ROOT / "teil1/listlabel/Abrechnung.json")
+        env.pop("LL_LAYOUT_EXPORT", None)
+    elif name == "teil2":
+        folder = STATE / name / "daten"
+        folder.mkdir(parents=True, exist_ok=True)
+        env.pop("LL_LAYOUT", None)
+        env.pop("LL_LAYOUT_EXPORT", None)
+        env["REPORT_JWT_KEY"] = secret("teil2.jwt")
+        env["REPORT_DATA_DIR"] = str(folder)
     return env
 
 
@@ -188,9 +215,10 @@ def stop(name):
 def test(name):
     if not owned(name):
         return False, f"{name} ist nicht durch diesen Projektordner gestartet."
-    run = subprocess.run([sys.executable, "teil1/pruefen.py", SERVICES[name].url], cwd=ROOT,
-                         env=environment(name), stdout=subprocess.PIPE,
-                         stderr=subprocess.STDOUT, text=True)
+    base = SERVICES[name].url
+    cmd = ["teil1/pruefen.py", base] if name == "teil1" else ["teil2/pruefen.py", "--url", base]
+    run = subprocess.run([sys.executable, *cmd], cwd=ROOT, env=environment(name),
+                         stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
     return run.returncode == 0, run.stdout.strip()
 
 
@@ -207,28 +235,49 @@ def main():
     commands = parser.add_subparsers(dest="action", required=True)
     for action in ("build", "start", "status", "test", "stop"):
         command = commands.add_parser(action)
-        command.add_argument("ziel", choices=PUBLIC)
+        command.add_argument("ziel", choices=(*PUBLIC, "alle"))
+    token = commands.add_parser("token", help="Lokales Demo-Token für Teil 2 ausgeben, z. B. nordlicht-person.")
+    token.add_argument("profil", help="Demoprofil aus teil2/demo_token.py, z. B. nordlicht-person oder uferwerk-finanz")
     args = parser.parse_args()
     if not sys.platform.startswith("linux") or not hasattr(os, "pidfd_open"):
         parser.error("Die Prozessverwaltung benötigt Linux mit pidfd und Python ab 3.9.")
     os.umask(0o077)
-    name = args.ziel
-    svc = SERVICES[name]
     with lock():
-        if args.action == "build" or (args.action == "start" and not svc.dll.exists()):
-            build(svc.project)
+        if args.action == "token":
+            return subprocess.run([sys.executable, str(ROOT / "teil2/demo_token.py"), args.profil],
+                                  env=environment("teil2")).returncode
+        names = PUBLIC if args.ziel == "alle" else (args.ziel,)
+        if args.action in ("build", "start"):
+            for name in names:
+                if args.action == "build" or not SERVICES[name].dll.exists():
+                    build(SERVICES[name].project)
         if args.action == "start":
-            start(name)
+            new = []
+            try:
+                for name in names:
+                    if start(name):
+                        new.append(name)
+            except BaseException:
+                for name in reversed(new):
+                    stop(name)
+                raise
         elif args.action == "stop":
-            stop(name)
+            for name in reversed(names):
+                stop(name)
         elif args.action == "status":
-            data = owned(name)
-            status = f"läuft (PID {data['pid']})" if data else "beendet"
-            print(f"{name:10} {svc.url}  {status}")
+            for name in names:
+                data = owned(name)
+                status = f"läuft (PID {data['pid']})" if data else "beendet"
+                print(f"{name:10} {SERVICES[name].url}  {status}")
         elif args.action == "test":
-            good, info = test(name)
-            print(f"[{name}] {'OK' if good else 'FEHLER'}\n{info}", flush=True)
-            return 0 if good else 1
+            with ThreadPoolExecutor(max_workers=len(names)) as pool:
+                tasks = {n: pool.submit(test, n) for n in names}
+                passed = True
+                for n, task in tasks.items():
+                    good, info = task.result()
+                    print(f"[{n}] {'OK' if good else 'FEHLER'}\n{info}", flush=True)
+                    passed &= good
+            return 0 if passed else 1
     return 0
 
 
